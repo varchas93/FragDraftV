@@ -1006,7 +1006,7 @@ def main():
         [data-testid="stHorizontalBlock"] { flex-wrap:wrap; gap:.55rem; }
         [data-testid="column"] { min-width:min(100%, 145px) !important; }
         .arena-floor { height:320px; }
-        .tournament-card { padding:15px; border-radius:20px; }
+        .tournament-card { flex-direction:column; align-items:stretch; gap:12px; padding:14px; border-radius:20px; }.tournament-card-copy { align-items:flex-start; gap:10px; }.tournament-icon { width:48px; height:48px; flex:none; }.tournament-card h3 { font-size:1rem; line-height:1.2; }.tournament-card p { font-size:.78rem; line-height:1.35; }.event-status { align-self:flex-start; }.stButton>button { min-height:48px; border-radius:15px; font-size:.86rem; }.round-row-open,.round-row-completed { min-height:54px; }
         .leaderboard-player-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
         .leaderboard-team-card { padding:13px; border-radius:18px; }
         .leaderboard-player-card { padding:9px; }
@@ -1027,7 +1027,7 @@ def main():
         .slot-name { font-size:.68rem; }
         .slot-meta { font-size:.57rem; }
         .left { left:20%; }.right { left:80%; }
-        .event-status { padding:6px 7px; }
+        .event-status { padding:6px 7px; }.tournament-card-copy { gap:8px; }.tournament-icon { width:42px; height:42px; }.tournament-card h3 { font-size:.92rem; }.tournament-card p { font-size:.72rem; }.stButton>button { min-height:46px; width:100%; }.section-eyebrow { font-size:.6rem; letter-spacing:.12em; }
         .leaderboard-player-grid { grid-template-columns:1fr; }
         .leaderboard-team-header { align-items:flex-start; }
       }
