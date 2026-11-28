@@ -235,6 +235,17 @@ def create_cegc_master(data: dict) -> tuple[bool, str]:
     return True, f"Created the CEGC master tournament with {len(rounds)} closed rounds and {len(master['players'])} players."
 
 
+def build_master_player_pool(master: dict, selected_teams: list[str]) -> list[dict]:
+    selected = {str(team).casefold() for team in selected_teams}
+    pool = [dict(player) for player in master.get("players", []) if str(player.get("esports_team", "")).casefold() in selected]
+    pool.sort(key=lambda item: (-int(item.get("elims", 0) or 0), str(item.get("player", "")).casefold()))
+    for rank, player in enumerate(pool, start=1):
+        player["rank"] = rank
+        player["overall_elims"] = int(player.get("elims", 0) or 0)
+        player["points"] = player["overall_elims"] * POINTS_PER_ELIMINATION
+    return pool
+
+
 def show_tournaments(data: dict):
     lanes = {
         "live": [event for event in data["tournaments"] if not event.get("master_id") and not event.get("is_master") and tournament_lane(event) == "live"],
@@ -510,29 +521,37 @@ def show_admin(data: dict):
                 st.error(f"CEGC import failed: {exc}")
         st.divider()
         name = st.text_input("Tournament name")
+        masters = [event for event in data["tournaments"] if event.get("is_master")]
+        master_ids = ["standalone"] + [event["id"] for event in masters]
+        parent_id = st.selectbox("Parent master tournament", master_ids, format_func=lambda item_id: "Standalone tournament" if item_id == "standalone" else tournament(data, item_id)["name"], help="Choose a master to inherit only its esports teams and player pool.")
+        parent = None if parent_id == "standalone" else tournament(data, parent_id)
         source_rows = load_source_rows()
         periods = available_periods(source_rows)
-        period = st.selectbox("Player pool source period", periods, help="Choose which period supplies eligible players. Suggestions are ranked by Overall eliminations.")
-        source_teams = available_teams(source_rows, period)
-        team_sizes = {team: sum(1 for row in source_rows if row["period"] == period and row["esports_team"] == team) for team in source_teams}
+        period = "CEGC 2026" if parent else st.selectbox("Player pool source period", periods, help="Choose which period supplies eligible players. Suggestions are ranked by Overall eliminations.")
+        source_teams = sorted({str(player.get("esports_team", "")) for player in parent.get("players", []) if str(player.get("esports_team", "")).strip()}) if parent else available_teams(source_rows, period)
+        team_sizes = {team: (sum(1 for player in parent.get("players", []) if str(player.get("esports_team", "")) == team) if parent else sum(1 for row in source_rows if row["period"] == period and row["esports_team"] == team)) for team in source_teams}
         selected_teams = st.multiselect(
-            "Select 16–24 esports teams",
+            "Select esports teams from the selected pool",
             source_teams,
             max_selections=24,
             format_func=lambda team: f"{team} · {team_sizes[team]} players",
             help="Selecting a team automatically adds its players to the tournament pool.",
         )
-        st.caption(f"{len(selected_teams)} of 16–24 teams selected. Team names are matched to player tags from the source workbook.")
+        st.caption(f"{len(selected_teams)} teams selected. {('Teams and players are inherited from ' + parent['name'] + '.') if parent else 'Team names are matched to player tags from the source workbook.'}")
         if st.button("Create tournament"):
             errors = []
             if len(name.strip()) < 3:
                 errors.append("Tournament name must contain at least 3 characters.")
-            errors.extend(validate_tournament_teams(selected_teams, source_teams))
+            if parent:
+                if not selected_teams:
+                    errors.append("Select at least one esports team from the master tournament.")
+            else:
+                errors.extend(validate_tournament_teams(selected_teams, source_teams))
             if errors:
                 for error in errors:
                     st.error(error)
             else:
-                player_pool = build_player_pool(source_rows, period, selected_teams)
+                player_pool = build_master_player_pool(parent, selected_teams) if parent else build_player_pool(source_rows, period, selected_teams)
                 if len(player_pool) < 5:
                     st.error("The selected teams do not have enough players in this period.")
                     return
@@ -542,6 +561,7 @@ def show_admin(data: dict):
                     "name": name.strip(),
                     "status": "open",
                     "period": period,
+                    "master_id": parent_id if parent else None,
                     "selected_teams": selected_teams,
                     "players": player_pool,
                     "stats": [],
