@@ -270,9 +270,12 @@ def build_master_player_pool(master: dict, selected_teams: list[str]) -> list[di
 
 
 def tournament_logo_data(event: dict) -> str:
-    master_name = str(event.get("name", "")) if event.get("is_master") else str(event.get("master_name", ""))
-    logo_name = "pmgc-logo.png" if event.get("is_master") and "PMGC" in str(event.get("name", "")) or str(event.get("master_id", "")).startswith("pmgc-2026") else "cegc-logo.png"
-    if event.get("is_master") or "CEGC 2026" in master_name or str(event.get("master_id", "")).startswith("cegc-2026"):
+    event_name = str(event.get("name", ""))
+    master_name = str(event.get("master_name", ""))
+    is_pmgc = "PUBG Mobile Global Championship" in event_name or "PUBG Mobile Global Championship" in master_name or str(event.get("master_id", "")).startswith("pmgc-2026")
+    is_cegc = "CEGC 2026" in event_name or "CEGC 2026" in master_name or str(event.get("master_id", "")).startswith("cegc-2026")
+    if is_pmgc or is_cegc:
+        logo_name = "pmgc-logo.png" if is_pmgc else "cegc-logo.png"
         logo = Path(__file__).parent / logo_name
         if logo.exists():
             return base64.b64encode(logo.read_bytes()).decode("ascii")
