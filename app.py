@@ -180,11 +180,66 @@ def tournament_status_label(event: dict) -> str:
     return {"live": "Live", "completed": "Completed", "upcoming": "Upcoming"}[tournament_lane(event)]
 
 
+def master_rounds(data: dict, master_id: str) -> list[dict]:
+    return [event for event in data.get("tournaments", []) if event.get("master_id") == master_id]
+
+
+def load_round_csv(path: Path) -> tuple[list[dict], list[dict]]:
+    frame = pd.read_csv(path)
+    players = []
+    stats = []
+    for _, row in frame.iterrows():
+        name = str(row.get("player", "")).strip()
+        esports_team = str(row.get("esports_team", "")).strip()
+        if not name or name.casefold() == "nan":
+            continue
+        player_id = f"{esports_team}::{name}" if esports_team else name
+        elims = int(float(row.get("elims", 0) or 0))
+        contribution = row.get("contribution", 0)
+        players.append({"id": player_id, "player": name, "esports_team": esports_team, "period": "CEGC 2026", "rank": 0, "matches_played": int(float(row.get("MP", 0) or 0)), "elims": elims, "points": elims * POINTS_PER_ELIMINATION, "avg_elims": float(row.get("Avg", 0) or 0), "max_elims": int(float(row.get("Max Elims", 0) or 0))})
+        stats.append({"player": name, "player_id": player_id, "esports_team": esports_team, "elims": elims, "contribution": contribution})
+    return players, stats
+
+
+def create_cegc_master(data: dict) -> tuple[bool, str]:
+    master_name = "CEGC 2026 - Chennai Esports Global Championship 2026"
+    if any(event.get("name") == master_name for event in data.get("tournaments", [])):
+        return False, "The CEGC 2026 master tournament already exists."
+    import_dir = Path(__file__).parent / "cegc_import"
+    rounds = [("Group Stage 1", "Group_Stage_1.csv"), ("Group Stage 2", "Group_Stage_2.csv"), ("Upper Bracket", "Upper_Bracket.csv"), ("Lower Bracket", "Lower_Bracket.csv")]
+    master_id = "cegc-2026-" + uuid.uuid4().hex[:8]
+    master = {"id": master_id, "name": master_name, "status": "completed", "is_master": True, "players": [], "stats": [], "stats_imported": True, "round_ids": []}
+    combined_players = {}
+    combined_stats = {}
+    for round_name, filename in rounds:
+        players, stats = load_round_csv(import_dir / filename)
+        round_id = re.sub("[^a-z0-9]+", "-", round_name.lower()).strip("-") + "-" + uuid.uuid4().hex[:6]
+        event = {"id": round_id, "name": round_name, "status": "completed", "master_id": master_id, "round_name": round_name, "period": "CEGC 2026", "players": players, "stats": stats, "stats_imported": True, "stats_imports": []}
+        data["tournaments"].append(event)
+        master["round_ids"].append(round_id)
+        for player in players:
+            combined_players[player["id"]] = player
+        for stat in stats:
+            key = stat["player_id"]
+            if key not in combined_stats:
+                combined_stats[key] = dict(stat)
+                combined_stats[key]["elims"] = 0
+            combined_stats[key]["elims"] += int(stat.get("elims", 0) or 0)
+    master["players"] = list(combined_players.values())
+    master["stats"] = list(combined_stats.values())
+    for rank, player in enumerate(sorted(master["players"], key=lambda item: (-combined_stats.get(item["id"], {}).get("elims", 0), item["player"].casefold())), start=1):
+        player["rank"] = rank
+        player["elims"] = combined_stats.get(player["id"], {}).get("elims", 0)
+        player["points"] = player["elims"] * POINTS_PER_ELIMINATION
+    data["tournaments"].insert(0, master)
+    return True, f"Created the CEGC master tournament with {len(rounds)} closed rounds and {len(master['players'])} players."
+
+
 def show_tournaments(data: dict):
     lanes = {
-        "live": [event for event in data["tournaments"] if tournament_lane(event) == "live"],
-        "completed": [event for event in data["tournaments"] if tournament_lane(event) == "completed"],
-        "upcoming": [event for event in data["tournaments"] if tournament_lane(event) == "upcoming"],
+        "live": [event for event in data["tournaments"] if not event.get("master_id") and not event.get("is_master") and tournament_lane(event) == "live"],
+        "completed": [event for event in data["tournaments"] if (event.get("is_master") or not event.get("master_id")) and tournament_lane(event) == "completed"],
+        "upcoming": [event for event in data["tournaments"] if not event.get("master_id") and not event.get("is_master") and tournament_lane(event) == "upcoming"],
     }
     open_events = lanes["live"]
     total_entries = len(data["teams"])
@@ -214,6 +269,9 @@ def show_tournaments(data: dict):
               <p>{len(event['players'])} eligible players · {len(event.get('selected_teams', []))} esports teams · {count} squads</p></div>
               <div class="event-status {lane}">{escape(tournament_status_label(event).upper())}</div>
             </div>""", unsafe_allow_html=True)
+            if event.get("is_master"):
+                rounds = master_rounds(data, event["id"])
+                st.caption("Rounds: " + " · ".join(round_item["name"] for round_item in rounds))
             st.button(cta, key=f"open-{event['id']}", on_click=open_tournament, args=(event["id"],), type="primary" if lane == "live" else "secondary")
         st.markdown("</div>", unsafe_allow_html=True)
 
@@ -436,6 +494,21 @@ def show_admin(data: dict):
                 st.success(f"{selected_event['name']} moved to {tournament_status_label(selected_event)}.")
                 st.rerun()
     with create:
+        st.subheader("Create a master tournament from prepared rounds")
+        st.caption("This imports the four normalized CEGC round files, marks every round closed, and keeps their player history under one master tournament.")
+        if st.button("Create CEGC 2026 master and rounds", type="primary"):
+            try:
+                created, message = create_cegc_master(data)
+                if created:
+                    save_store(data)
+                    calculate_event_scores.cache_clear()
+                    st.success(message)
+                    st.rerun()
+                else:
+                    st.warning(message)
+            except Exception as exc:
+                st.error(f"CEGC import failed: {exc}")
+        st.divider()
         name = st.text_input("Tournament name")
         source_rows = load_source_rows()
         periods = available_periods(source_rows)
