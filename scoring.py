@@ -63,7 +63,12 @@ def calculate_player_points(stats: pd.DataFrame) -> pd.DataFrame:
     eligible = data["elims"] >= MIN_ELIMS_FOR_CONTRIBUTION_BONUS
     data["contribution_points"] = 0
     data.loc[eligible, "contribution_points"] = (data.loc[eligible, "contribution_percent"] // 10).astype(int)
-    data["total"] = data["elimination_points"] + data["contribution_points"]
+    data["assist_points"] = pd.to_numeric(data.get("assists", pd.Series(0, index=data.index)), errors="coerce").fillna(0) * 0.5
+    data["total"] = data["elimination_points"]
+    if bool(data.attrs.get("include_contribution_points", True)):
+        data["total"] = data["total"] + data["contribution_points"]
+    if bool(data.attrs.get("include_assist_points", False)):
+        data["total"] = data["total"] + data["assist_points"]
     return data
 
 
@@ -76,9 +81,12 @@ def contribution_percentages(values: pd.Series) -> pd.Series:
     return numeric.where(~ratios, numeric * 100)
 
 
-def calculate_leaderboard(teams: pd.DataFrame, stats: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame, list[str]]:
+def calculate_leaderboard(teams: pd.DataFrame, stats: pd.DataFrame, include_assist_points: bool = False, include_contribution_points: bool = True) -> tuple[pd.DataFrame, pd.DataFrame, list[str]]:
+    stats = stats.copy()
+    stats.attrs["include_assist_points"] = include_assist_points
+    stats.attrs["include_contribution_points"] = include_contribution_points
     player_points = calculate_player_points(stats)
-    aggregates = {"player": ("player", "first"), "total": ("total", "sum"), "elims": ("elims", "sum")}
+    aggregates = {"player": ("player", "first"), "total": ("total", "sum"), "elims": ("elims", "sum"), "assist_points": ("assist_points", "sum")}
     if "esports_team" in player_points:
         aggregates["esports_team"] = ("esports_team", "first")
     totals = player_points.groupby("player_id", as_index=False).agg(**aggregates)

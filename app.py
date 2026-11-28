@@ -74,10 +74,10 @@ def start_team_creation(event_id: str) -> None:
 
 
 @lru_cache(maxsize=16)
-def calculate_event_scores(teams_json: str, stats_json: str):
+def calculate_event_scores(teams_json: str, stats_json: str, include_assist_points: bool = False, include_contribution_points: bool = True):
     teams = pd.read_json(io.StringIO(teams_json), orient="records")
     stats = pd.read_json(io.StringIO(stats_json), orient="records")
-    return calculate_leaderboard(teams, stats)
+    return calculate_leaderboard(teams, stats, include_assist_points, include_contribution_points)
 
 
 def leaderboard(data: dict, event: dict):
@@ -87,7 +87,7 @@ def leaderboard(data: dict, event: dict):
         return None
     teams_json = teams.to_json(orient="records", date_format="iso")
     stats_json = pd.DataFrame(stats).to_json(orient="records", date_format="iso")
-    board, points, warnings = calculate_event_scores(teams_json, stats_json)
+    board, points, warnings = calculate_event_scores(teams_json, stats_json, bool(event.get("include_assist_points", False)), bool(event.get("include_contribution_points", True)))
     board = board.copy()
     return board, points, warnings
 
@@ -207,7 +207,7 @@ def load_round_csv(path: Path) -> tuple[list[dict], list[dict]]:
         elims = int(float(row.get("elims", 0) or 0))
         contribution = row.get("contribution", 0)
         players.append({"id": player_id, "player": name, "esports_team": esports_team, "period": "CEGC 2026", "rank": 0, "matches_played": int(float(row.get("MP", 0) or 0)), "elims": elims, "points": elims * POINTS_PER_ELIMINATION, "avg_elims": float(row.get("Avg", 0) or 0), "max_elims": int(float(row.get("Max Elims", 0) or 0))})
-        stats.append({"player": name, "player_id": player_id, "esports_team": esports_team, "elims": elims, "contribution": contribution})
+        stats.append({"player": name, "player_id": player_id, "esports_team": esports_team, "elims": elims, "contribution": contribution, "assists": int(float(row.get("assists", 0) or 0))})
     return players, stats
 
 
@@ -245,6 +245,19 @@ def create_cegc_master(data: dict) -> tuple[bool, str]:
     return True, f"Created the CEGC master tournament with {len(rounds)} closed rounds and {len(master['players'])} players."
 
 
+def create_pmgc_master(data: dict) -> tuple[bool, str]:
+    master_name = "PUBG Mobile Global Championship 2026"
+    if any(event.get("name") == master_name for event in data.get("tournaments", [])):
+        return False, "The PMGC 2026 master tournament already exists."
+    players, stats = load_round_csv(Path(__file__).parent / "pmgc_import" / "The_Gauntlet.csv")
+    master_id = "pmgc-2026-" + uuid.uuid4().hex[:8]
+    round_id = "the-gauntlet-" + uuid.uuid4().hex[:6]
+    child = {"id": round_id, "name": "The Gauntlet", "status": "open", "master_id": master_id, "round_name": "The Gauntlet", "period": "PMGC 2026", "players": players, "stats": stats, "stats_imported": True, "include_assist_points": True, "include_contribution_points": True}
+    master = {"id": master_id, "name": master_name, "status": "open", "is_master": True, "players": players, "stats": stats, "stats_imported": True, "round_ids": [round_id], "include_assist_points": True, "include_contribution_points": True}
+    data["tournaments"].extend([master, child])
+    return True, f"Created PMGC 2026 with The Gauntlet and {len(players)} players. Assist scoring is enabled at 0.5 points per assist."
+
+
 def build_master_player_pool(master: dict, selected_teams: list[str]) -> list[dict]:
     selected = {str(team).casefold() for team in selected_teams}
     pool = [dict(player) for player in master.get("players", []) if str(player.get("esports_team", "")).casefold() in selected]
@@ -258,8 +271,9 @@ def build_master_player_pool(master: dict, selected_teams: list[str]) -> list[di
 
 def tournament_logo_data(event: dict) -> str:
     master_name = str(event.get("name", "")) if event.get("is_master") else str(event.get("master_name", ""))
+    logo_name = "pmgc-logo.png" if event.get("is_master") and "PMGC" in str(event.get("name", "")) or str(event.get("master_id", "")).startswith("pmgc-2026") else "cegc-logo.png"
     if event.get("is_master") or "CEGC 2026" in master_name or str(event.get("master_id", "")).startswith("cegc-2026"):
-        logo = Path(__file__).parent / "cegc-logo.png"
+        logo = Path(__file__).parent / logo_name
         if logo.exists():
             return base64.b64encode(logo.read_bytes()).decode("ascii")
     return ""
@@ -560,12 +574,25 @@ def show_admin(data: dict):
                     st.warning(message)
             except Exception as exc:
                 st.error(f"CEGC import failed: {exc}")
+        if st.button("Create PMGC 2026 master and The Gauntlet"):
+            try:
+                created, message = create_pmgc_master(data)
+                if created:
+                    save_store(data)
+                    st.success(message)
+                    st.rerun()
+                else:
+                    st.warning(message)
+            except Exception as exc:
+                st.error(f"PMGC import failed: {exc}")
         st.divider()
         name = st.text_input("Tournament name")
         masters = [event for event in data["tournaments"] if event.get("is_master")]
         master_ids = ["standalone"] + [event["id"] for event in masters]
         parent_id = st.selectbox("Parent master tournament", master_ids, format_func=lambda item_id: "Standalone tournament" if item_id == "standalone" else tournament(data, item_id)["name"], help="Choose a master to inherit only its esports teams and player pool.")
         parent = None if parent_id == "standalone" else tournament(data, parent_id)
+        include_assist_points = st.checkbox("Include assist points (0.5 points per assist)", value=bool(parent and parent.get("include_assist_points", False)))
+        include_contribution_points = st.checkbox("Include contribution points", value=True)
         source_rows = load_source_rows()
         periods = available_periods(source_rows)
         period = "CEGC 2026" if parent else st.selectbox("Player pool source period", periods, help="Choose which period supplies eligible players. Suggestions are ranked by Overall eliminations.")
@@ -603,6 +630,8 @@ def show_admin(data: dict):
                     "status": "open",
                     "period": period,
                     "master_id": parent_id if parent else None,
+                    "include_assist_points": include_assist_points,
+                    "include_contribution_points": include_contribution_points,
                     "selected_teams": selected_teams,
                     "players": player_pool,
                     "stats": [],
