@@ -312,11 +312,26 @@ def show_tournament_hub(data: dict):
         return
     event = tournament(data, event_id)
     st.header(event["name"])
+    if event.get("is_master"):
+        rounds = master_rounds(data, event["id"])
+        st.subheader("Tournament rounds")
+        st.caption("Choose a round below to create a squad or view that round’s leaderboard.")
+        if not rounds:
+            st.info("The admin has not created any rounds yet.")
+        for round_event in rounds:
+            round_left, round_mid, round_right = st.columns([2.4, 1, 1])
+            round_left.markdown(f"**{round_event['name']}**  \n{len(round_event.get('players', []))} players · {round_event['status'].title()}")
+            round_mid.caption(f"{sum(item['tournament_id'] == round_event['id'] for item in data['teams'])} squads")
+            if round_event.get("status") == "open":
+                round_right.button("Create team", key=f"master-round-create-{round_event['id']}", on_click=start_team_creation, args=(round_event['id'],), type="primary")
+            else:
+                round_right.button("View round", key=f"master-round-view-{round_event['id']}", on_click=open_tournament, args=(round_event['id'],))
+        st.divider()
     left, middle, right = st.columns(3)
     left.metric("Status", event["status"].title())
     middle.metric("Player pool", len(event["players"]))
     right.metric("Teams entered", sum(item["tournament_id"] == event["id"] for item in data["teams"]))
-    if event["status"] == "open":
+    if event["status"] == "open" and not event.get("is_master"):
         st.button("Create team and join tournament", type="primary", on_click=start_team_creation, args=(event["id"],))
     else:
         st.info("This tournament is locked. You can still view its rankings below.")
