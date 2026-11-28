@@ -256,6 +256,15 @@ def build_master_player_pool(master: dict, selected_teams: list[str]) -> list[di
     return pool
 
 
+def tournament_logo_data(event: dict) -> str:
+    master_name = str(event.get("name", "")) if event.get("is_master") else str(event.get("master_name", ""))
+    if event.get("is_master") or "CEGC 2026" in master_name or str(event.get("master_id", "")).startswith("cegc-2026"):
+        logo = Path(__file__).parent / "cegc-logo.png"
+        if logo.exists():
+            return base64.b64encode(logo.read_bytes()).decode("ascii")
+    return ""
+
+
 def show_tournaments(data: dict):
     lanes = {
         "live": [event for event in data["tournaments"] if (event.get("is_master") or not event.get("master_id")) and display_tournament_lane(data, event) == "live"],
@@ -284,10 +293,13 @@ def show_tournaments(data: dict):
         for event in lanes[lane]:
             count = sum(item["tournament_id"] == event["id"] for item in data["teams"])
             cta = "Build a team" if lane == "live" else "View tournament"
+            logo_data = tournament_logo_data(event)
+            logo_html = f'<img class="tournament-icon" src="data:image/png;base64,{logo_data}" alt="CEGC logo">' if logo_data else ""
             st.markdown(f"""
             <div class="tournament-card tournament-card-{lane}">
-              <div><span class="event-chip">{escape({'live': 'Live', 'completed': 'Completed', 'upcoming': 'Upcoming'}[lane].upper())}</span><h3>{escape(event['name'])}</h3>
+              <div class="tournament-card-copy">{logo_html}<div><span class="event-chip">{escape({'live': 'Live', 'completed': 'Completed', 'upcoming': 'Upcoming'}[lane].upper())}</span><h3>{escape(event['name'])}</h3>
               <p>{len(event['players'])} eligible players · {len(event.get('selected_teams', []))} esports teams · {count} squads</p></div>
+              </div>
               <div class="event-status {lane}">{escape(lane.upper())}</div>
             </div>""", unsafe_allow_html=True)
             if event.get("is_master"):
@@ -322,7 +334,9 @@ def show_tournament_hub(data: dict):
         for round_event in rounds:
             round_left, round_mid, round_right = st.columns([2.4, 1, 1])
             round_class = "round-row-open" if round_event.get("status") == "open" else "round-row-completed"
-            round_left.markdown(f"<div class='{round_class}'><strong>{escape(round_event['name'])}</strong><br><span>{len(round_event.get('players', []))} players · {escape(round_event['status'].title())}</span></div>", unsafe_allow_html=True)
+            round_logo = tournament_logo_data(round_event)
+            round_icon = f'<img class="round-icon" src="data:image/png;base64,{round_logo}" alt="CEGC logo">' if round_logo else ""
+            round_left.markdown(f"<div class='{round_class}'>{round_icon}<span><strong>{escape(round_event['name'])}</strong><br><span>{len(round_event.get('players', []))} players · {escape(round_event['status'].title())}</span></span></div>", unsafe_allow_html=True)
             round_mid.caption(f"{sum(item['tournament_id'] == round_event['id'] for item in data['teams'])} squads")
             if round_event.get("status") == "open":
                 round_right.button("Create team", key=f"master-round-create-{round_event['id']}", on_click=start_team_creation, args=(round_event['id'],), type="primary")
@@ -921,7 +935,7 @@ def main():
       [data-testid="stMetric"] { padding:13px; border:0; border-radius:18px; background:#20241e; }.stMetric label { color:#aeb5a2 !important; }.stMetric [data-testid="stMetricValue"] { color:#b6ff00; font-size:1.25rem; }
       div[data-baseweb="select"] > div,.stTextInput input { background:#22261f !important; border:1px solid #363d2e !important; color:#f7f8f2 !important; border-radius:16px !important; }.stProgress > div > div { background:#b6ff00; }
       .tournament-card { display:flex; justify-content:space-between; align-items:center; padding:19px 20px; margin:13px 0 8px; border:1px solid transparent; border-radius:24px; background:#20231f; box-shadow:inset 0 1px #ffffff0d; transition:opacity .2s ease, transform .2s ease, box-shadow .2s ease; }.tournament-card h3 { margin:9px 0 4px; color:#fff; letter-spacing:-.03em; }.tournament-card p { margin:0; color:#aeb5a2; }.tournament-card-live { border-color:#b6ff00aa; background:linear-gradient(105deg,#29391b,#20231f 70%); box-shadow:0 0 0 1px #b6ff0033, 0 10px 30px #b6ff0018, inset 0 1px #ffffff18; transform:translateY(-2px); }.tournament-card-live h3 { color:#f4ffd9; font-size:1.12rem; }.tournament-card-live p { color:#d0deb9; }.tournament-card-completed { opacity:.56; filter:saturate(.55); }.tournament-card-completed h3 { color:#aeb5a7; text-shadow:0 0 10px #aeb5a733; }.tournament-card-completed p { color:#7f887d; }.tournament-card-completed:hover { opacity:.78; }.event-chip { color:#15190f; background:#b6ff00; padding:4px 9px; border-radius:99px; font-size:.68rem; font-weight:800; }.event-status { font-size:.68rem; font-weight:800; padding:8px 10px; border-radius:99px; }.event-status.open { color:#b6ff00; background:#2b3920; }.event-status.locked { color:#d0d3c5; background:#353833; }
-      .round-row-open { padding:10px 12px; border-left:3px solid #b6ff00; border-radius:8px; background:#b6ff0010; color:#f4ffd9; box-shadow:0 0 18px #b6ff0010; }.round-row-open span { color:#cfe7a9; }.round-row-completed { padding:10px 12px; border-left:3px solid #697266; color:#858d82; opacity:.5; filter:saturate(.45); }.round-row-completed strong { color:#9da69a; }.round-row-completed span { color:#70796e; }
+      .tournament-card-copy { display:flex; align-items:center; gap:14px; }.tournament-icon { width:58px; height:58px; object-fit:contain; border-radius:14px; background:#070807; border:1px solid #ffffff22; padding:4px; }.round-row-open,.round-row-completed { display:flex; align-items:center; gap:10px; }.round-icon { width:34px; height:34px; object-fit:contain; border-radius:8px; background:#070807; padding:2px; }.round-row-open { padding:10px 12px; border-left:3px solid #b6ff00; border-radius:8px; background:#b6ff0010; color:#f4ffd9; box-shadow:0 0 18px #b6ff0010; }.round-row-open span { color:#cfe7a9; }.round-row-completed { padding:10px 12px; border-left:3px solid #697266; color:#858d82; opacity:.5; filter:saturate(.45); }.round-row-completed strong { color:#9da69a; }.round-row-completed span { color:#70796e; }
       .leaderboard-team-card { margin:14px 0; padding:17px; border:1px solid #ffffff13; border-radius:22px; background:linear-gradient(145deg,#1d231a,#141713 74%); box-shadow:inset 0 1px #ffffff0a,0 10px 26px #0002; }
       .leaderboard-team-header { display:flex; align-items:center; justify-content:space-between; gap:16px; }
       .leaderboard-team-identity { display:flex; align-items:center; gap:13px; min-width:0; }.leaderboard-rank { display:grid; place-items:center; flex:none; width:42px; height:42px; border:1px solid #b6ff0055; border-radius:14px; background:#b6ff0018; color:#caff45; font-weight:900; }
