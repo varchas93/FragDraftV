@@ -180,6 +180,16 @@ def tournament_status_label(event: dict) -> str:
     return {"live": "Live", "completed": "Completed", "upcoming": "Upcoming"}[tournament_lane(event)]
 
 
+def display_tournament_lane(data: dict, event: dict) -> str:
+    if event.get("is_master"):
+        child_lanes = [tournament_lane(child) for child in master_rounds(data, event["id"])]
+        if "live" in child_lanes:
+            return "live"
+        if "upcoming" in child_lanes:
+            return "upcoming"
+    return tournament_lane(event)
+
+
 def master_rounds(data: dict, master_id: str) -> list[dict]:
     return [event for event in data.get("tournaments", []) if event.get("master_id") == master_id]
 
@@ -248,9 +258,9 @@ def build_master_player_pool(master: dict, selected_teams: list[str]) -> list[di
 
 def show_tournaments(data: dict):
     lanes = {
-        "live": [event for event in data["tournaments"] if not event.get("master_id") and not event.get("is_master") and tournament_lane(event) == "live"],
-        "completed": [event for event in data["tournaments"] if (event.get("is_master") or not event.get("master_id")) and tournament_lane(event) == "completed"],
-        "upcoming": [event for event in data["tournaments"] if not event.get("master_id") and not event.get("is_master") and tournament_lane(event) == "upcoming"],
+        "live": [event for event in data["tournaments"] if (event.get("is_master") or not event.get("master_id")) and display_tournament_lane(data, event) == "live"],
+        "completed": [event for event in data["tournaments"] if (event.get("is_master") or not event.get("master_id")) and display_tournament_lane(data, event) == "completed"],
+        "upcoming": [event for event in data["tournaments"] if (event.get("is_master") or not event.get("master_id")) and display_tournament_lane(data, event) == "upcoming"],
     }
     open_events = lanes["live"]
     total_entries = len(data["teams"])
@@ -276,9 +286,9 @@ def show_tournaments(data: dict):
             cta = "Build a team" if lane == "live" else "View tournament"
             st.markdown(f"""
             <div class="tournament-card">
-              <div><span class="event-chip">{escape(tournament_status_label(event).upper())}</span><h3>{escape(event['name'])}</h3>
+              <div><span class="event-chip">{escape({'live': 'Live', 'completed': 'Completed', 'upcoming': 'Upcoming'}[lane].upper())}</span><h3>{escape(event['name'])}</h3>
               <p>{len(event['players'])} eligible players · {len(event.get('selected_teams', []))} esports teams · {count} squads</p></div>
-              <div class="event-status {lane}">{escape(tournament_status_label(event).upper())}</div>
+              <div class="event-status {lane}">{escape(lane.upper())}</div>
             </div>""", unsafe_allow_html=True)
             if event.get("is_master"):
                 rounds = master_rounds(data, event["id"])
