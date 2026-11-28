@@ -697,8 +697,27 @@ def show_admin(data: dict):
 
 
 def show_authentication() -> None:
-    st.title("Welcome to Frag Draft V")
-    st.caption("Create an account to build teams, join tournaments, and keep your entries saved.")
+    logo_path = Path(__file__).parent / "frag-draft-v-helmet.png"
+    logo_data = base64.b64encode(logo_path.read_bytes()).decode("ascii")
+    st.markdown("""
+    <style>
+      .auth-shell { max-width:720px; margin:4vh auto 0; padding:0 1rem 3rem; }
+      .auth-brand { display:flex; align-items:center; gap:14px; margin-bottom:26px; }
+      .auth-logo { width:68px; height:68px; object-fit:contain; border-radius:18px; border:1px solid #b6ff0055; background:#121a0d; box-shadow:0 0 28px #b6ff0022; }
+      .auth-brand-name { color:#f7f8f2; font-size:1.55rem; font-weight:800; letter-spacing:-.04em; text-transform:uppercase; }
+      .auth-brand-name span { color:#b6ff00; }
+      .auth-tagline { color:#b6ff00; font-size:.64rem; font-weight:800; letter-spacing:.18em; margin-top:2px; }
+      .auth-card { padding:clamp(1.35rem,4vw,2.4rem); border:1px solid #b6ff0030; border-radius:24px; background:linear-gradient(145deg,#151d11e8,#0b0e0be8); box-shadow:0 18px 60px #0008; }
+      .auth-card h1 { margin:0 0 .45rem; color:#f7f8f2; font-size:clamp(2rem,5vw,3.1rem); letter-spacing:-.055em; line-height:1; }
+      .auth-card p { color:#aeb5a7; }
+      .auth-card [data-testid="stTabs"] button { color:#aeb5a7; font-weight:700; }
+      .auth-card [data-testid="stTabs"] button[aria-selected="true"] { color:#b6ff00; }
+      .auth-card input { background:#0b0e0b; border-color:#ffffff22; }
+      @media(max-width:520px){ .auth-shell { margin-top:1vh; }.auth-logo { width:56px; height:56px; }.auth-brand-name { font-size:1.25rem; } }
+    </style>
+    """, unsafe_allow_html=True)
+    st.markdown(f'''<div class="auth-shell"><div class="auth-brand"><img class="auth-logo" src="data:image/png;base64,{logo_data}" alt="Frag Draft V helmet logo"><div><div class="auth-brand-name">Frag <span>Draft V</span></div><div class="auth-tagline">BGMI FANTASY</div></div></div><div class="auth-card">''', unsafe_allow_html=True)
+    st.markdown("<h1>Pick your five.<br>Beat the board.</h1><p>Sign in to build teams, join tournaments, and keep your entries saved.</p>", unsafe_allow_html=True)
     sign_in_tab, sign_up_tab = st.tabs(["Sign in", "Create account"])
     with sign_in_tab:
         with st.form("sign-in-form"):
@@ -731,6 +750,7 @@ def show_authentication() -> None:
                         st.rerun()
                 except Exception as exc:
                     st.error(f"Could not create the account: {exc}")
+    st.markdown("</div></div>", unsafe_allow_html=True)
 
 
 def main():
