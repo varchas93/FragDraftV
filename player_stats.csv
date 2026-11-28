@@ -1,0 +1,869 @@
+period,source_rank,player,esports_team,matches_played,elims,avg_elims,max_elims,zero_elims,five_plus_elims,contribution
+Week 1,1,Spraygod,WF,6,20,3.33,5.0,1.0,3.0,0.667
+Week 1,2,Justin,GDR,6,16,2.67,6.0,3.0,2.0,0.471
+Week 1,3,Lobster,EPI,6,15,2.5,8.0,4.0,2.0,0.395
+Week 1,4,Yashu,QS,6,15,2.5,5.0,0.0,1.0,0.306
+Week 1,5,MasTer,QS,6,15,2.5,4.0,0.0,0.0,0.306
+Week 1,6,NinjaBoi,OUTRGE,6,14,2.33,5.0,1.0,1.0,0.412
+Week 1,7,Dope,NQSH,6,14,2.33,7.0,1.0,1.0,0.438
+Week 1,8,A1mbot,VE,6,13,2.17,4.0,2.0,0.0,0.361
+Week 1,9,Sarang,8BIT,6,13,2.17,4.0,1.0,0.0,0.342
+Week 1,10,Hector,VE,6,13,2.17,5.0,1.0,1.0,0.361
+Week 1,11,Shubh,8BIT,6,13,2.17,5.0,2.0,1.0,0.342
+Week 1,12,Apollozz,NINZA,6,13,2.17,6.0,1.0,1.0,0.406
+Week 1,13,Areeb,EPI,6,13,2.17,6.0,3.0,2.0,0.342
+Week 1,14,Maxioso,RSPT,6,13,2.17,8.0,2.0,1.0,0.419
+Week 1,15,GyroGOD,4END,6,13,2.17,6.0,1.0,1.0,0.406
+Week 1,16,BeastOG,HCATZ,6,13,2.17,7.0,1.0,1.0,0.351
+Week 1,17,AnujTooOP,WW,6,12,2.0,4.0,1.0,0.0,0.387
+Week 1,18,Knight,OUTRGE,6,11,1.83,9.0,4.0,1.0,0.324
+Week 1,19,Legit,SOUL,6,11,1.83,7.0,2.0,1.0,0.407
+Week 1,20,Harsh,TAG,6,11,1.83,4.0,2.0,0.0,0.55
+Week 1,21,Akop,OG,6,11,1.83,4.0,2.0,0.0,0.379
+Week 1,22,WizzGod,OG,6,11,1.83,6.0,1.0,1.0,0.379
+Week 1,23,SarwarOG,ZARK,6,11,1.83,5.0,3.0,1.0,0.478
+Week 1,24,DhruvG,RCE,6,11,1.83,3.0,1.0,0.0,0.297
+Week 1,25,Punkk,BAR,6,11,1.83,4.0,1.0,0.0,0.379
+Week 1,26,Fragger,RCE,6,11,1.83,6.0,3.0,1.0,0.297
+Week 1,27,Spirit,HCATZ,6,11,1.83,7.0,3.0,1.0,0.297
+Week 1,28,Taurus,K9,6,11,1.83,9.0,3.0,1.0,0.344
+Week 1,29,PRATiK,SBS,6,11,1.83,4.0,2.0,0.0,0.367
+Week 1,30,RexBoy,7GODS,6,10,1.67,4.0,3.0,0.0,0.455
+Week 1,31,Saum4y,GODL,6,10,1.67,5.0,3.0,1.0,0.323
+Week 1,32,Admino,GODL,6,10,1.67,4.0,1.0,0.0,0.323
+Week 1,33,Levi,RGE,6,10,1.67,5.0,1.0,1.0,0.357
+Week 1,34,Viperr,GENS,6,10,1.67,2.0,0.0,0.0,0.526
+Week 1,35,Skipz,8BIT,6,10,1.67,7.0,3.0,1.0,0.263
+Week 1,36,Shyam,WELT,6,10,1.67,3.0,1.0,0.0,0.294
+Week 1,37,Archit,QS,6,10,1.67,5.0,3.0,1.0,0.204
+Week 1,38,Hexe,HCATZ,6,10,1.67,4.0,2.0,0.0,0.27
+Week 1,39,Pain,RNTX,6,9,1.5,4.0,3.0,0.0,0.36
+Week 1,40,DeltaPG,GDR,6,9,1.5,4.0,2.0,0.0,0.265
+Week 1,41,Ryzen,WIND,6,9,1.5,3.0,1.0,0.0,0.45
+Week 1,42,S1MP,MADK,6,9,1.5,3.0,1.0,0.0,0.36
+Week 1,43,DragonOP,WELT,6,9,1.5,4.0,1.0,0.0,0.265
+Week 1,44,Yamiii,GODFVR,6,9,1.5,5.0,3.0,1.0,0.45
+Week 1,45,Daksh,QS,6,9,1.5,3.0,1.0,0.0,0.184
+Week 1,46,RageGod,H4K,6,9,1.5,4.0,2.0,0.0,0.5
+Week 1,47,Goblin,SOUL,6,8,1.33,3.0,2.0,0.0,0.296
+Week 1,48,Harshil,MYTH,6,8,1.33,4.0,2.0,0.0,0.444
+Week 1,49,RicoOP,WELT,6,8,1.33,5.0,3.0,1.0,0.235
+Week 1,50,Veyron,WW,6,8,1.33,3.0,1.0,0.0,0.258
+Week 1,51,Dreams,WW,6,8,1.33,4.0,2.0,0.0,0.258
+Week 1,52,Javin,NINZA,6,8,1.33,4.0,2.0,0.0,0.25
+Week 1,53,Psycho,RCE,6,8,1.33,3.0,2.0,0.0,0.216
+Week 1,54,Coffin,SANTA,6,8,1.33,4.0,3.0,0.0,0.333
+Week 1,55,Superb,TKM,6,8,1.33,4.0,3.0,0.0,0.471
+Week 1,56,Shockwave,SBS,6,8,1.33,4.0,3.0,0.0,0.267
+Week 1,57,Phoenix,NBE,6,7,1.17,4.0,2.0,0.0,0.35
+Week 1,58,Ninnjuuu,7GODS,6,7,1.17,3.0,2.0,0.0,0.318
+Week 1,59,Kratos,NBE,6,7,1.17,4.0,3.0,0.0,0.35
+Week 1,60,Attanki,OG,6,7,1.17,4.0,2.0,0.0,0.241
+Week 1,61,TraceGod,RNTX,6,7,1.17,2.0,0.0,0.0,0.28
+Week 1,62,Proo,RGE,6,7,1.17,5.0,3.0,1.0,0.25
+Week 1,63,YuvaOP,RISING,6,7,1.17,3.0,1.0,0.0,0.5
+Week 1,64,Flash,RCE,6,7,1.17,3.0,2.0,0.0,0.189
+Week 1,65,PAINisLIVE,ZARK,6,7,1.17,3.0,2.0,0.0,0.304
+Week 1,66,Omegaa,BAR,6,7,1.17,2.0,2.0,0.0,0.241
+Week 1,67,NoBii,MADK,6,7,1.17,3.0,2.0,0.0,0.28
+Week 1,68,Gokul,WELT,6,7,1.17,4.0,4.0,0.0,0.206
+Week 1,69,Nihu,GODFVR,6,7,1.17,4.0,3.0,0.0,0.35
+Week 1,70,damuuu,GENXFM,6,7,1.17,4.0,3.0,0.0,0.333
+Week 1,71,Chokeboy,IRIS,6,7,1.17,3.0,2.0,0.0,0.636
+Week 1,72,Wanted,NQSH,6,7,1.17,3.0,3.0,0.0,0.219
+Week 1,73,BaDop,4END,6,7,1.17,2.0,2.0,0.0,0.219
+Week 1,74,SnowJod,K9,6,7,1.17,3.0,2.0,0.0,0.219
+Week 1,75,GamlaBoy,DIEM,6,7,1.17,2.0,2.0,0.0,0.389
+Week 1,76,Saumraj,K9,6,7,1.17,3.0,1.0,0.0,0.219
+Week 1,77,PRiNCE,SBS,6,7,1.17,5.0,4.0,1.0,0.233
+Week 1,78,Detrox,MYTH,6,6,1.0,4.0,3.0,0.0,0.333
+Week 1,79,Lovish,RGE,6,6,1.0,4.0,4.0,0.0,0.214
+Week 1,80,Rony,VE,6,6,1.0,3.0,3.0,0.0,0.167
+Week 1,81,Spower,GODL,6,6,1.0,4.0,3.0,0.0,0.194
+Week 1,82,Nakul,SOUL,6,6,1.0,2.0,2.0,0.0,0.222
+Week 1,83,Godx,HB,3,6,2.0,4.0,1.0,0.0,0.462
+Week 1,84,Nooob,M4,6,6,1.0,2.0,2.0,0.0,0.286
+Week 1,85,Fierce,NINZA,6,6,1.0,2.0,2.0,0.0,0.188
+Week 1,86,WhiteT1ger,HB,6,6,1.0,3.0,3.0,0.0,0.3
+Week 1,87,Termi,BAR,6,6,1.0,3.0,2.0,0.0,0.207
+Week 1,88,SyraX,AX,6,6,1.0,4.0,4.0,0.0,0.4
+Week 1,89,K4NHA,WF,6,6,1.0,2.0,3.0,0.0,0.2
+Week 1,90,Joyesh,4END,6,6,1.0,4.0,3.0,0.0,0.188
+Week 1,91,Adonis,SANTA,6,6,1.0,3.0,3.0,0.0,0.25
+Week 1,92,Hesperos,RSPT,6,6,1.0,3.0,2.0,0.0,0.194
+Week 1,93,Fraggernub,NQSH,6,6,1.0,2.0,1.0,0.0,0.188
+Week 1,94,Ayden,RSPT,6,6,1.0,2.0,2.0,0.0,0.194
+Week 1,95,ghost,GENXFM,6,6,1.0,3.0,2.0,0.0,0.286
+Week 1,96,Zucksyyy,VJAY,6,6,1.0,3.0,3.0,0.0,0.375
+Week 1,97,MannyJod,4END,6,6,1.0,4.0,3.0,0.0,0.188
+Week 1,98,DipOP,GENXFM,6,6,1.0,4.0,3.0,0.0,0.286
+Week 1,99,PHANTOM,DIEM,6,6,1.0,2.0,2.0,0.0,0.333
+Week 1,100,Nodii,H4K,6,6,1.0,5.0,4.0,1.0,0.333
+Week 1,101,Smoker,K9,3,6,2.0,4.0,0.0,0.0,0.261
+Week 1,102,Slug,OUTRGE,6,5,0.83,4.0,4.0,0.0,0.147
+Week 1,103,Hydro,TAG,6,5,0.83,3.0,3.0,0.0,0.25
+Week 1,104,Knowme,NBE,6,5,0.83,1.0,1.0,0.0,0.25
+Week 1,105,HunterZ,GENS,6,5,0.83,3.0,3.0,0.0,0.263
+Week 1,106,Neyo,GDR,6,5,0.83,3.0,3.0,0.0,0.147
+Week 1,107,Manya,GODL,6,5,0.83,2.0,3.0,0.0,0.161
+Week 1,108,Roman,RGE,6,5,0.83,2.0,3.0,0.0,0.179
+Week 1,109,NinjaJod,RNTX,6,5,0.83,1.0,1.0,0.0,0.2
+Week 1,110,Justy,TT,6,5,0.83,3.0,3.0,0.0,0.357
+Week 1,111,Infinity,WIND,6,5,0.83,3.0,3.0,0.0,0.25
+Week 1,112,Gokuu,M4,6,5,0.83,4.0,4.0,0.0,0.238
+Week 1,113,ShadowOG,MADK,6,5,0.83,3.0,3.0,0.0,0.2
+Week 1,114,Viper,4TR,6,5,0.83,3.0,4.0,0.0,0.333
+Week 1,115,Shayaan,BAR,6,5,0.83,3.0,4.0,0.0,0.172
+Week 1,116,Ralphie,EPI,6,5,0.83,2.0,3.0,0.0,0.132
+Week 1,117,Shadow7,NINZA,6,5,0.83,3.0,3.0,0.0,0.156
+Week 1,118,Henry,M4,6,5,0.83,3.0,3.0,0.0,0.238
+Week 1,119,Naman,M4,6,5,0.83,2.0,3.0,0.0,0.238
+Week 1,120,Devotee,AX,6,5,0.83,2.0,2.0,0.0,0.333
+Week 1,121,Probot,WIND,6,5,0.83,3.0,3.0,0.0,0.25
+Week 1,122,Lens,RSPT,5,5,1.0,3.0,2.0,0.0,0.172
+Week 1,123,Alpha,SANTA,6,5,0.83,3.0,4.0,0.0,0.208
+Week 1,124,Litboii,VJAY,6,5,0.83,1.0,1.0,0.0,0.313
+Week 1,125,Amaan,TKM,6,5,0.83,4.0,4.0,0.0,0.294
+Week 1,126,Punisher,SANTA,6,5,0.83,2.0,2.0,0.0,0.208
+Week 1,127,KrisOP,NQSH,6,5,0.83,2.0,3.0,0.0,0.156
+Week 1,128,Beast,VE,6,4,0.67,2.0,3.0,0.0,0.111
+Week 1,129,Moksh,7GODS,6,4,0.67,3.0,4.0,0.0,0.182
+Week 1,130,Aquanox,GDR,6,4,0.67,2.0,3.0,0.0,0.118
+Week 1,131,Mafia,ELT,6,4,0.67,3.0,4.0,0.0,0.5
+Week 1,132,Proton,RNTX,6,4,0.67,2.0,4.0,0.0,0.16
+Week 1,133,Omegaa,OUTRGE,6,4,0.67,1.0,2.0,0.0,0.118
+Week 1,134,Aimgod,TT,6,4,0.67,2.0,3.0,0.0,0.286
+Week 1,135,RushBoy,HB,6,4,0.67,3.0,4.0,0.0,0.2
+Week 1,136,FlexJod,4TR,6,4,0.67,2.0,4.0,0.0,0.267
+Week 1,137,5py,LSDE,6,4,0.67,2.0,3.0,0.0,0.286
+Week 1,138,KaaLan,LSDE,6,4,0.67,2.0,3.0,0.0,0.286
+Week 1,139,Afu,LSDE,6,4,0.67,2.0,3.0,0.0,0.286
+Week 1,140,Arther,4TR,6,4,0.67,1.0,2.0,0.0,0.267
+Week 1,141,ClutchGod,MADK,6,4,0.67,3.0,4.0,0.0,0.16
+Week 1,142,Matrix,GODFVR,6,4,0.67,2.0,3.0,0.0,0.2
+Week 1,143,FuZzy,DIEM,6,4,0.67,2.0,3.0,0.0,0.222
+Week 1,144,Ryu,LEFP,6,4,0.67,2.0,4.0,0.0,0.444
+Week 1,145,Aadi07,SBS,6,4,0.67,3.0,4.0,0.0,0.133
+Week 1,146,Lucifer,MYTH,6,3,0.5,1.0,3.0,0.0,0.167
+Week 1,147,Fury,GENS,6,3,0.5,2.0,4.0,0.0,0.158
+Week 1,148,Jelly,TAG,6,3,0.5,1.0,3.0,0.0,0.15
+Week 1,149,MrIGL,TT,6,3,0.5,1.0,3.0,0.0,0.214
+Week 1,150,Eggy,EPI,4,3,0.75,3.0,3.0,0.0,0.086
+Week 1,151,FoxOP,RISING,6,3,0.5,1.0,3.0,0.0,0.214
+Week 1,152,Beast04,WW,6,3,0.5,2.0,4.0,0.0,0.097
+Week 1,153,Bunny,HB,6,3,0.5,2.0,4.0,0.0,0.15
+Week 1,154,FouL,RISING,6,3,0.5,2.0,4.0,0.0,0.214
+Week 1,155,Goten,WF,6,3,0.5,2.0,4.0,0.0,0.1
+Week 1,156,ChandanOP,ZARK,6,3,0.5,2.0,4.0,0.0,0.13
+Week 1,157,Honey,LEFP,6,3,0.5,2.0,4.0,0.0,0.333
+Week 1,158,Zereff,TKM,6,3,0.5,2.0,4.0,0.0,0.176
+Week 1,159,Sketch,HCATZ,6,3,0.5,1.0,3.0,0.0,0.081
+Week 1,160,JONNY,VJAY,6,3,0.5,1.0,3.0,0.0,0.188
+Week 1,161,Juicy,8BIT,6,2,0.33,1.0,4.0,0.0,0.053
+Week 1,162,ScarryJod,ELT,6,2,0.33,1.0,4.0,0.0,0.25
+Week 1,163,Venom,ELT,6,2,0.33,1.0,4.0,0.0,0.25
+Week 1,164,Joker,SOUL,6,2,0.33,2.0,5.0,0.0,0.074
+Week 1,165,Reaper,TT,6,2,0.33,1.0,4.0,0.0,0.143
+Week 1,166,Anonymous,4TR,6,2,0.33,2.0,5.0,0.0,0.133
+Week 1,167,EviL,LSDE,6,2,0.33,1.0,4.0,0.0,0.143
+Week 1,168,Proo,AX,6,2,0.33,1.0,4.0,0.0,0.133
+Week 1,169,Raiden,AX,6,2,0.33,1.0,4.0,0.0,0.133
+Week 1,170,Morty,ZARK,6,2,0.33,1.0,4.0,0.0,0.087
+Week 1,171,SycnoOG,VJAY,6,2,0.33,2.0,5.0,0.0,0.125
+Week 1,172,buNny,GENXFM,6,2,0.33,1.0,4.0,0.0,0.095
+Week 1,173,Wizard,H4K,6,2,0.33,2.0,5.0,0.0,0.111
+Week 1,174,Harshu,IRIS,6,2,0.33,2.0,5.0,0.0,0.182
+Week 1,175,FanOP,EPI,2,2,1.0,1.0,0.0,0.0,0.667
+Week 1,176,Ninja,7GODS,6,1,0.17,1.0,5.0,0.0,0.045
+Week 1,177,Gravity,GENS,6,1,0.17,1.0,5.0,0.0,0.053
+Week 1,178,Daddy,MYTH,6,1,0.17,1.0,5.0,0.0,0.056
+Week 1,179,Aadi,NBE,6,1,0.17,1.0,5.0,0.0,0.05
+Week 1,180,Jonathan,TAG,6,1,0.17,1.0,5.0,0.0,0.05
+Week 1,181,Kyzer,WIND,6,1,0.17,1.0,5.0,0.0,0.05
+Week 1,182,BeardBaba,RISING,6,1,0.17,1.0,5.0,0.0,0.071
+Week 1,183,Sensei,WF,6,1,0.17,1.0,5.0,0.0,0.033
+Week 1,184,Sujal,H4K,6,1,0.17,1.0,5.0,0.0,0.056
+Week 1,185,TapGod,IRIS,6,1,0.17,1.0,5.0,0.0,0.091
+Week 1,186,Arto,IRIS,5,1,0.2,1.0,4.0,0.0,0.125
+Week 1,187,Stranger,K9,3,1,0.33,1.0,2.0,0.0,0.111
+Week 1,188,Yash18,LEFP,6,1,0.17,1.0,5.0,0.0,0.111
+Week 1,189,Max,LEFP,6,1,0.17,1.0,5.0,0.0,0.111
+Week 1,190,Lucifer,TKM,6,1,0.17,1.0,5.0,0.0,0.059
+Week 1,191,HEROO,HB,3,1,0.33,1.0,2.0,0.0,0.143
+Week 1,192,Jazzy,RSPT,1,1,1.0,1.0,0.0,0.0,0.5
+Week 1,193,Insidious,DIEM,3,1,0.33,1.0,2.0,0.0,0.091
+Week 1,194,Owais,ELT,6,0,0.0,0.0,6.0,0.0,0.0
+Week 1,195,Aaru,OG,6,0,0.0,0.0,6.0,0.0,0.0
+Week 1,196,K47,DIEM,3,0,0.0,0.0,3.0,0.0,0.0
+Week 1,197,RanveerOG,GODFVR,6,0,0.0,0.0,6.0,0.0,0.0
+Week 1,198,YprBolte,IRIS,1,0,0.0,0.0,1.0,0.0,0.0
+Week 2,1,YprBolte,IRIS,6,25,4.17,8.0,2.0,4.0,0.625
+Week 2,2,Mafia,ELT,6,18,3.0,4.0,1.0,0.0,0.429
+Week 2,3,Justin,GDR,6,16,2.67,8.0,1.0,1.0,0.356
+Week 2,4,SarwarOG,ZARK,6,16,2.67,6.0,1.0,2.0,0.444
+Week 2,5,Viper,4TR,6,16,2.67,6.0,1.0,1.0,0.571
+Week 2,6,Proo,AX,6,16,2.67,6.0,1.0,2.0,0.5
+Week 2,7,Pain,RNTX,6,15,2.5,6.0,1.0,2.0,0.405
+Week 2,8,HunterZ,GENS,6,14,2.33,5.0,2.0,2.0,0.359
+Week 2,9,S1MP,MADK,6,14,2.33,7.0,2.0,1.0,0.368
+Week 2,10,Godx,HB,6,14,2.33,6.0,1.0,1.0,0.341
+Week 2,11,Litboii,VJAY,6,14,2.33,6.0,2.0,2.0,0.35
+Week 2,12,JONNY,VJAY,6,14,2.33,5.0,2.0,1.0,0.35
+Week 2,13,Sarang,8BIT,6,13,2.17,5.0,1.0,1.0,0.302
+Week 2,14,ScarryJod,ELT,6,13,2.17,5.0,0.0,1.0,0.31
+Week 2,15,Neyo,GDR,6,13,2.17,3.0,0.0,0.0,0.289
+Week 2,16,Aimgod,TT,6,13,2.17,5.0,1.0,1.0,0.382
+Week 2,17,Bunny,HB,4,13,3.25,7.0,0.0,1.0,0.361
+Week 2,18,Hydro,TAG,6,12,2.0,6.0,3.0,1.0,0.316
+Week 2,19,Jonathan,TAG,6,12,2.0,4.0,1.0,0.0,0.316
+Week 2,20,Superb,TKM,6,12,2.0,5.0,2.0,1.0,0.343
+Week 2,21,Goblin,SOUL,6,11,1.83,3.0,1.0,0.0,0.344
+Week 2,22,Shubh,8BIT,6,11,1.83,3.0,1.0,0.0,0.256
+Week 2,23,Beast,VE,6,11,1.83,3.0,0.0,0.0,0.423
+Week 2,24,Skipz,8BIT,6,11,1.83,3.0,1.0,0.0,0.256
+Week 2,25,ClutchGod,MADK,6,11,1.83,5.0,3.0,1.0,0.289
+Week 2,26,ChandanOP,ZARK,6,11,1.83,5.0,2.0,1.0,0.306
+Week 2,27,Max,LEFP,6,11,1.83,4.0,2.0,0.0,0.55
+Week 2,28,Lucifer,TKM,6,11,1.83,5.0,1.0,1.0,0.314
+Week 2,29,Slug,OUTRGE,6,10,1.67,4.0,3.0,0.0,0.345
+Week 2,30,Knowme,NBE,6,10,1.67,6.0,3.0,1.0,0.385
+Week 2,31,TraceGod,RNTX,6,10,1.67,4.0,2.0,0.0,0.27
+Week 2,32,Viperr,GENS,6,10,1.67,5.0,2.0,1.0,0.256
+Week 2,33,Apollozz,NINZA,6,10,1.67,5.0,2.0,1.0,0.303
+Week 2,34,NoBii,MADK,6,10,1.67,3.0,1.0,0.0,0.263
+Week 2,35,Dope,NQSH,6,10,1.67,7.0,4.0,1.0,0.556
+Week 2,36,Legit,SOUL,6,9,1.5,5.0,2.0,1.0,0.281
+Week 2,37,Detrox,MYTH,6,9,1.5,4.0,2.0,0.0,0.474
+Week 2,38,Ninja,7GODS,6,9,1.5,6.0,4.0,1.0,0.346
+Week 2,39,DeltaPG,GDR,6,9,1.5,4.0,1.0,0.0,0.2
+Week 2,40,Gravity,GENS,6,9,1.5,3.0,1.0,0.0,0.231
+Week 2,41,RushBoy,HB,6,9,1.5,5.0,3.0,1.0,0.22
+Week 2,42,YuvaOP,RISING,6,9,1.5,3.0,2.0,0.0,0.375
+Week 2,43,Shadow7,NINZA,6,9,1.5,4.0,2.0,0.0,0.273
+Week 2,44,Maxioso,RSPT,6,9,1.5,4.0,3.0,0.0,0.692
+Week 2,45,Coffin,SANTA,6,9,1.5,3.0,2.0,0.0,0.474
+Week 2,46,Zereff,TKM,6,9,1.5,2.0,1.0,0.0,0.257
+Week 2,47,Toxic,RCE,6,9,1.5,5.0,4.0,1.0,0.45
+Week 2,48,RexBoy,7GODS,6,8,1.33,3.0,2.0,0.0,0.308
+Week 2,49,Admino,GODL,6,8,1.33,3.0,3.0,0.0,0.308
+Week 2,50,Akop,OG,6,8,1.33,2.0,1.0,0.0,0.4
+Week 2,51,Juicy,8BIT,6,8,1.33,5.0,2.0,1.0,0.186
+Week 2,52,Spower,GODL,6,8,1.33,4.0,2.0,0.0,0.308
+Week 2,53,MrIGL,TT,6,8,1.33,5.0,3.0,1.0,0.235
+Week 2,54,RicoOP,WELT,6,8,1.33,4.0,2.0,0.0,0.333
+Week 2,55,Eggy,EPI,6,8,1.33,2.0,1.0,0.0,0.32
+Week 2,56,Lobster,EPI,6,8,1.33,6.0,4.0,1.0,0.32
+Week 2,57,Harshu,IRIS,6,8,1.33,4.0,2.0,0.0,0.2
+Week 2,58,Knight,OUTRGE,6,7,1.17,2.0,2.0,0.0,0.241
+Week 2,59,Phoenix,NBE,6,7,1.17,3.0,2.0,0.0,0.269
+Week 2,60,Harsh,TAG,6,7,1.17,4.0,2.0,0.0,0.184
+Week 2,61,Ninnjuuu,7GODS,6,7,1.17,4.0,2.0,0.0,0.269
+Week 2,62,WizzGod,OG,6,7,1.17,4.0,3.0,0.0,0.35
+Week 2,63,NinjaBoi,OUTRGE,6,7,1.17,3.0,3.0,0.0,0.241
+Week 2,64,Aquanox,GDR,6,7,1.17,3.0,2.0,0.0,0.156
+Week 2,65,Venom,ELT,6,7,1.17,4.0,2.0,0.0,0.167
+Week 2,66,Harshil,MYTH,6,7,1.17,3.0,1.0,0.0,0.368
+Week 2,67,Proton,RNTX,6,7,1.17,3.0,3.0,0.0,0.189
+Week 2,68,Jelly,TAG,6,7,1.17,3.0,1.0,0.0,0.184
+Week 2,69,Reaper,TT,6,7,1.17,3.0,3.0,0.0,0.206
+Week 2,70,PAINisLIVE,ZARK,6,7,1.17,3.0,3.0,0.0,0.194
+Week 2,71,Areeb,EPI,6,7,1.17,3.0,2.0,0.0,0.28
+Week 2,72,Javin,NINZA,5,7,1.4,3.0,2.0,0.0,0.226
+Week 2,73,Henry,M4,6,7,1.17,4.0,3.0,0.0,0.333
+Week 2,74,FouL,RISING,6,7,1.17,3.0,2.0,0.0,0.292
+Week 2,75,Devotee,AX,6,7,1.17,5.0,3.0,1.0,0.219
+Week 2,76,SycnoOG,VJAY,6,7,1.17,2.0,1.0,0.0,0.175
+Week 2,77,Punisher,SANTA,6,7,1.17,3.0,2.0,0.0,0.368
+Week 2,78,MannyJod,4END,6,7,1.17,5.0,3.0,1.0,0.538
+Week 2,79,DipOP,GENXFM,6,7,1.17,3.0,2.0,0.0,0.467
+Week 2,80,Saum4y,GODL,6,6,1.0,4.0,3.0,0.0,0.231
+Week 2,81,A1mbot,VE,6,6,1.0,2.0,1.0,0.0,0.231
+Week 2,82,Hector,VE,6,6,1.0,4.0,3.0,0.0,0.231
+Week 2,83,Fury,GENS,6,6,1.0,2.0,1.0,0.0,0.154
+Week 2,84,Nakul,SOUL,6,6,1.0,3.0,3.0,0.0,0.188
+Week 2,85,Joker,SOUL,6,6,1.0,4.0,3.0,0.0,0.188
+Week 2,86,Justy,TT,6,6,1.0,4.0,3.0,0.0,0.176
+Week 2,87,DhruvG,RCE,6,6,1.0,5.0,4.0,1.0,0.3
+Week 2,88,Fierce,NINZA,6,6,1.0,3.0,3.0,0.0,0.182
+Week 2,89,Punkk,BAR,6,6,1.0,2.0,3.0,0.0,0.4
+Week 2,90,SyraX,AX,6,6,1.0,5.0,4.0,1.0,0.188
+Week 2,91,Gokul,WELT,6,6,1.0,2.0,2.0,0.0,0.25
+Week 2,92,Shyam,WELT,6,6,1.0,3.0,3.0,0.0,0.25
+Week 2,93,Yashu,QS,6,6,1.0,2.0,2.0,0.0,0.316
+Week 2,94,Chokeboy,IRIS,6,6,1.0,5.0,4.0,1.0,0.15
+Week 2,95,Daksh,QS,6,6,1.0,3.0,2.0,0.0,0.316
+Week 2,96,SnowJod,K9,6,6,1.0,2.0,1.0,0.0,0.316
+Week 2,97,GamlaBoy,DIEM,6,6,1.0,2.0,3.0,0.0,0.261
+Week 2,98,PHANTOM,DIEM,6,6,1.0,3.0,2.0,0.0,0.261
+Week 2,99,Wizard,H4K,6,6,1.0,2.0,2.0,0.0,0.5
+Week 2,100,PRATiK,SBS,6,6,1.0,6.0,5.0,1.0,0.5
+Week 2,101,Insidious,DIEM,6,6,1.0,4.0,3.0,0.0,0.261
+Week 2,102,Kratos,NBE,6,5,0.83,2.0,3.0,0.0,0.192
+Week 2,103,Proo,RGE,6,5,0.83,3.0,3.0,0.0,0.357
+Week 2,104,NinjaJod,RNTX,6,5,0.83,3.0,4.0,0.0,0.135
+Week 2,105,Omegaa,OUTRGE,6,5,0.83,2.0,2.0,0.0,0.172
+Week 2,106,FlexJod,4TR,6,5,0.83,3.0,3.0,0.0,0.179
+Week 2,107,FoxOP,RISING,6,5,0.83,2.0,3.0,0.0,0.208
+Week 2,108,Gokuu,M4,6,5,0.83,2.0,3.0,0.0,0.238
+Week 2,109,WhiteT1ger,HB,6,5,0.83,3.0,4.0,0.0,0.122
+Week 2,110,Archit,QS,6,5,0.83,3.0,4.0,0.0,0.263
+Week 2,111,Yamiii,GODFVR,6,5,0.83,3.0,4.0,0.0,0.333
+Week 2,112,Matrix,GODFVR,6,5,0.83,3.0,3.0,0.0,0.333
+Week 2,113,Zucksyyy,VJAY,6,5,0.83,2.0,3.0,0.0,0.125
+Week 2,114,Taurus,K9,6,5,0.83,3.0,3.0,0.0,0.263
+Week 2,115,FuZzy,DIEM,6,5,0.83,2.0,2.0,0.0,0.217
+Week 2,116,Sketch,HCATZ,6,5,0.83,4.0,4.0,0.0,0.313
+Week 2,117,Lovish,RGE,5,4,0.8,2.0,2.0,0.0,0.308
+Week 2,118,Attanki,OG,6,4,0.67,2.0,3.0,0.0,0.2
+Week 2,119,Owais,ELT,6,4,0.67,2.0,3.0,0.0,0.095
+Week 2,120,Manya,GODL,6,4,0.67,2.0,4.0,0.0,0.154
+Week 2,121,Aadi,NBE,6,4,0.67,2.0,3.0,0.0,0.154
+Week 2,122,Nooob,M4,6,4,0.67,2.0,3.0,0.0,0.19
+Week 2,123,Afu,LSDE,6,4,0.67,2.0,3.0,0.0,0.333
+Week 2,124,Termi,BAR,6,4,0.67,4.0,5.0,0.0,0.267
+Week 2,125,Arther,4TR,6,4,0.67,2.0,3.0,0.0,0.143
+Week 2,126,Veyron,WW,6,4,0.67,3.0,4.0,0.0,0.308
+Week 2,127,AnujTooOP,WW,6,4,0.67,2.0,3.0,0.0,0.308
+Week 2,128,DragonOP,WELT,6,4,0.67,2.0,3.0,0.0,0.167
+Week 2,129,Shayaan,BAR,6,4,0.67,1.0,2.0,0.0,0.267
+Week 2,130,Fragger,RCE,6,4,0.67,1.0,2.0,0.0,0.2
+Week 2,131,K4NHA,WF,6,4,0.67,3.0,4.0,0.0,0.364
+Week 2,132,Spirit,HCATZ,6,4,0.67,2.0,4.0,0.0,0.25
+Week 2,133,Nihu,GODFVR,6,4,0.67,2.0,3.0,0.0,0.267
+Week 2,134,Wanted,NQSH,6,4,0.67,2.0,3.0,0.0,0.222
+Week 2,135,BaDop,4END,6,4,0.67,2.0,4.0,0.0,0.308
+Week 2,136,BeastOG,HCATZ,6,4,0.67,3.0,4.0,0.0,0.25
+Week 2,137,Shockwave,SBS,6,4,0.67,2.0,3.0,0.0,0.333
+Week 2,138,Rony,VE,6,3,0.5,2.0,4.0,0.0,0.115
+Week 2,139,Roman,RGE,6,3,0.5,1.0,3.0,0.0,0.214
+Week 2,140,Ryzen,WIND,6,3,0.5,2.0,4.0,0.0,0.333
+Week 2,141,Infinity,WIND,6,3,0.5,2.0,4.0,0.0,0.333
+Week 2,142,Anonymous,4TR,6,3,0.5,1.0,3.0,0.0,0.107
+Week 2,143,KaaLan,LSDE,6,3,0.5,2.0,4.0,0.0,0.25
+Week 2,144,ShadowOG,MADK,6,3,0.5,1.0,3.0,0.0,0.079
+Week 2,145,Beast04,WW,6,3,0.5,2.0,4.0,0.0,0.231
+Week 2,146,EviL,LSDE,6,3,0.5,1.0,3.0,0.0,0.25
+Week 2,147,BeardBaba,RISING,6,3,0.5,2.0,4.0,0.0,0.125
+Week 2,148,Raiden,AX,6,3,0.5,2.0,4.0,0.0,0.094
+Week 2,149,Sensei,WF,6,3,0.5,2.0,4.0,0.0,0.273
+Week 2,150,Goten,WF,6,3,0.5,2.0,4.0,0.0,0.273
+Week 2,151,Hexe,HCATZ,6,3,0.5,3.0,5.0,0.0,0.188
+Week 2,152,ghost,GENXFM,6,3,0.5,1.0,3.0,0.0,0.2
+Week 2,153,Honey,LEFP,6,3,0.5,2.0,4.0,0.0,0.15
+Week 2,154,Amaan,TKM,6,3,0.5,2.0,4.0,0.0,0.086
+Week 2,155,buNny,GENXFM,6,3,0.5,2.0,4.0,0.0,0.2
+Week 2,156,Nodii,H4K,6,3,0.5,2.0,4.0,0.0,0.25
+Week 2,157,RageGod,H4K,6,3,0.5,2.0,4.0,0.0,0.25
+Week 2,158,Saumraj,K9,6,3,0.5,2.0,4.0,0.0,0.158
+Week 2,159,Yash18,LEFP,6,3,0.5,1.0,3.0,0.0,0.15
+Week 2,160,Ryu,LEFP,6,3,0.5,2.0,4.0,0.0,0.15
+Week 2,161,Smoker,K9,3,3,1.0,2.0,1.0,0.0,0.273
+Week 2,162,KRSNAJOD,M4,4,3,0.75,2.0,2.0,0.0,0.231
+Week 2,163,Levi,RGE,5,2,0.4,1.0,3.0,0.0,0.143
+Week 2,164,Lucifer,MYTH,6,2,0.33,2.0,5.0,0.0,0.105
+Week 2,165,Moksh,7GODS,6,2,0.33,1.0,4.0,0.0,0.077
+Week 2,166,5py,LSDE,6,2,0.33,2.0,5.0,0.0,0.167
+Week 2,167,Dreams,WW,6,2,0.33,1.0,4.0,0.0,0.154
+Week 2,168,Ralphie,EPI,6,2,0.33,2.0,5.0,0.0,0.08
+Week 2,169,Naman,M4,2,2,1.0,2.0,1.0,0.0,0.25
+Week 2,170,Probot,WIND,6,2,0.33,2.0,5.0,0.0,0.222
+Week 2,171,Morty,ZARK,6,2,0.33,1.0,4.0,0.0,0.056
+Week 2,172,GyroGOD,4END,6,2,0.33,1.0,4.0,0.0,0.154
+Week 2,173,Adonis,SANTA,6,2,0.33,2.0,5.0,0.0,0.105
+Week 2,174,Hesperos,RSPT,6,2,0.33,1.0,4.0,0.0,0.154
+Week 2,175,Fraggernub,NQSH,6,2,0.33,1.0,4.0,0.0,0.111
+Week 2,176,MasTer,QS,6,2,0.33,1.0,4.0,0.0,0.105
+Week 2,177,Ayden,RSPT,6,2,0.33,1.0,4.0,0.0,0.154
+Week 2,178,KrisOP,NQSH,6,2,0.33,1.0,4.0,0.0,0.111
+Week 2,179,Stranger,K9,3,2,0.67,2.0,2.0,0.0,0.25
+Week 2,180,PRiNCE,SBS,6,2,0.33,1.0,4.0,0.0,0.167
+Week 2,181,Daddy,MYTH,6,1,0.17,1.0,5.0,0.0,0.053
+Week 2,182,Aaru,OG,6,1,0.17,1.0,5.0,0.0,0.05
+Week 2,183,Flash,RCE,6,1,0.17,1.0,5.0,0.0,0.05
+Week 2,184,Kyzer,WIND,6,1,0.17,1.0,5.0,0.0,0.111
+Week 2,185,Omegaa,BAR,6,1,0.17,1.0,5.0,0.0,0.067
+Week 2,186,Spraygod,WF,6,1,0.17,1.0,5.0,0.0,0.091
+Week 2,187,damuuu,GENXFM,5,1,0.2,1.0,4.0,0.0,0.083
+Week 2,188,Alpha,SANTA,6,1,0.17,1.0,5.0,0.0,0.053
+Week 2,189,RanveerOG,GODFVR,6,1,0.17,1.0,5.0,0.0,0.067
+Week 2,190,TapGod,IRIS,6,1,0.17,1.0,5.0,0.0,0.025
+Week 2,191,mogliOP,GENXFM,1,1,1.0,1.0,0.0,0.0,0.333
+Week 2,192,Auxin,NINZA,1,1,1.0,1.0,0.0,0.0,0.5
+Week 2,193,Joyesh,4END,6,0,0.0,0.0,6.0,0.0,0.0
+Week 2,194,Lens,RSPT,6,0,0.0,0.0,6.0,0.0,0.0
+Week 2,195,Sujal,H4K,6,0,0.0,0.0,6.0,0.0,0.0
+Week 2,196,Aadi07,SBS,6,0,0.0,0.0,6.0,0.0,0.0
+Week 2,197,HEROO,HB,2,0,0.0,0.0,2.0,0.0,0.0
+Week 2,198,SahilOpAf,RGE,2,0,0.0,0.0,2.0,0.0,0.0
+Week 3,1,Fragger,RCE,6,18,3.0,5.0,1.0,2.0,0.36
+Week 3,2,Kratos,NBE,6,16,2.67,5.0,1.0,1.0,0.348
+Week 3,3,DhruvG,RCE,6,16,2.67,9.0,1.0,1.0,0.32
+Week 3,4,Sarang,8BIT,6,15,2.5,6.0,1.0,1.0,0.417
+Week 3,5,TraceGod,RNTX,6,15,2.5,6.0,1.0,1.0,0.405
+Week 3,6,Justy,TT,6,15,2.5,8.0,2.0,1.0,0.484
+Week 3,7,EviL,LSDE,6,15,2.5,6.0,2.0,2.0,0.366
+Week 3,8,Sketch,HCATZ,5,15,3.0,7.0,0.0,1.0,0.357
+Week 3,9,Hydro,TAG,6,14,2.33,7.0,2.0,1.0,0.636
+Week 3,10,Knowme,NBE,6,14,2.33,5.0,1.0,1.0,0.304
+Week 3,11,SyraX,AX,6,14,2.33,5.0,1.0,1.0,0.4
+Week 3,12,Goten,WF,6,14,2.33,8.0,1.0,1.0,0.4
+Week 3,13,Yashu,QS,6,14,2.33,7.0,1.0,1.0,0.4
+Week 3,14,NinjaBoi,OUTRGE,6,13,2.17,10.0,4.0,1.0,0.406
+Week 3,15,KaaLan,LSDE,6,13,2.17,6.0,1.0,1.0,0.317
+Week 3,16,Arther,4TR,6,13,2.17,4.0,2.0,0.0,0.333
+Week 3,17,Goblin,SOUL,6,12,2.0,4.0,1.0,0.0,0.48
+Week 3,18,Viper,4TR,6,12,2.0,6.0,2.0,1.0,0.308
+Week 3,19,Phoenix,NBE,6,11,1.83,5.0,1.0,1.0,0.239
+Week 3,20,Viperr,GENS,6,11,1.83,5.0,2.0,1.0,0.379
+Week 3,21,Owais,ELT,6,11,1.83,6.0,2.0,1.0,0.44
+Week 3,22,FlexJod,4TR,6,11,1.83,4.0,1.0,0.0,0.282
+Week 3,23,Archit,QS,6,11,1.83,4.0,1.0,0.0,0.314
+Week 3,24,Hexe,HCATZ,6,11,1.83,4.0,2.0,0.0,0.262
+Week 3,25,Joyesh,4END,6,11,1.83,4.0,1.0,0.0,0.647
+Week 3,26,Pain,RNTX,6,10,1.67,4.0,2.0,0.0,0.27
+Week 3,27,Akop,OG,6,10,1.67,5.0,1.0,1.0,0.333
+Week 3,28,Shubh,8BIT,6,10,1.67,5.0,1.0,1.0,0.278
+Week 3,29,Juicy,8BIT,6,10,1.67,6.0,2.0,1.0,0.278
+Week 3,30,Harshil,MYTH,6,10,1.67,5.0,2.0,1.0,0.4
+Week 3,31,SarwarOG,ZARK,6,10,1.67,4.0,2.0,0.0,0.37
+Week 3,32,Flash,RCE,6,10,1.67,3.0,0.0,0.0,0.2
+Week 3,33,Fierce,NINZA,6,10,1.67,4.0,2.0,0.0,0.333
+Week 3,34,WhiteT1ger,HB,6,10,1.67,4.0,1.0,0.0,0.37
+Week 3,35,Lobster,EPI,6,10,1.67,4.0,1.0,0.0,0.385
+Week 3,36,Honey,LEFP,6,10,1.67,5.0,2.0,1.0,0.455
+Week 3,37,Detrox,MYTH,6,9,1.5,3.0,1.0,0.0,0.36
+Week 3,38,RexBoy,7GODS,6,9,1.5,4.0,3.0,0.0,0.321
+Week 3,39,WizzGod,OG,6,9,1.5,7.0,4.0,1.0,0.3
+Week 3,40,Ninja,7GODS,6,9,1.5,9.0,5.0,1.0,0.321
+Week 3,41,Termi,BAR,6,9,1.5,5.0,3.0,1.0,0.321
+Week 3,42,Punkk,BAR,6,9,1.5,3.0,1.0,0.0,0.321
+Week 3,43,PAINisLIVE,ZARK,6,9,1.5,5.0,3.0,1.0,0.333
+Week 3,44,Ralphie,EPI,6,9,1.5,3.0,1.0,0.0,0.346
+Week 3,45,ClutchGod,MADK,6,9,1.5,3.0,1.0,0.0,0.409
+Week 3,46,Henry,M4,6,9,1.5,3.0,3.0,0.0,0.321
+Week 3,47,K4NHA,WF,6,9,1.5,3.0,2.0,0.0,0.257
+Week 3,48,Litboii,VJAY,6,9,1.5,6.0,2.0,1.0,0.391
+Week 3,49,BeastOG,HCATZ,6,9,1.5,3.0,2.0,0.0,0.214
+Week 3,50,YprBolte,IRIS,6,9,1.5,2.0,1.0,0.0,0.5
+Week 3,51,Attanki,OG,6,8,1.33,3.0,2.0,0.0,0.267
+Week 3,52,Infinity,WIND,6,8,1.33,5.0,4.0,1.0,0.364
+Week 3,53,Nooob,M4,6,8,1.33,6.0,4.0,1.0,0.286
+Week 3,54,Afu,LSDE,6,8,1.33,5.0,4.0,1.0,0.195
+Week 3,55,Javin,NINZA,6,8,1.33,6.0,4.0,1.0,0.267
+Week 3,56,Proo,AX,6,8,1.33,3.0,2.0,0.0,0.229
+Week 3,57,Spraygod,WF,6,8,1.33,2.0,1.0,0.0,0.229
+Week 3,58,Maxioso,RSPT,6,8,1.33,3.0,2.0,0.0,0.364
+Week 3,59,Coffin,SANTA,6,8,1.33,5.0,3.0,1.0,0.381
+Week 3,60,damuuu,GENXFM,6,8,1.33,4.0,2.0,0.0,0.471
+Week 3,61,Superb,TKM,6,8,1.33,4.0,4.0,0.0,0.4
+Week 3,62,JDGaming,LEFP,6,8,1.33,5.0,2.0,1.0,0.364
+Week 3,63,Slug,OUTRGE,6,7,1.17,3.0,3.0,0.0,0.219
+Week 3,64,Rony,VE,6,7,1.17,4.0,3.0,0.0,0.389
+Week 3,65,Fury,GENS,6,7,1.17,4.0,2.0,0.0,0.241
+Week 3,66,DeltaPG,GDR,6,7,1.17,5.0,3.0,1.0,0.35
+Week 3,67,Aimgod,TT,6,7,1.17,3.0,1.0,0.0,0.226
+Week 3,68,RushBoy,HB,6,7,1.17,4.0,2.0,0.0,0.259
+Week 3,69,Godx,HB,6,7,1.17,5.0,3.0,1.0,0.259
+Week 3,70,Devotee,AX,6,7,1.17,3.0,2.0,0.0,0.2
+Week 3,71,Probot,WIND,6,7,1.17,3.0,2.0,0.0,0.318
+Week 3,72,Spirit,HCATZ,6,7,1.17,2.0,1.0,0.0,0.167
+Week 3,73,Lens,RSPT,6,7,1.17,3.0,2.0,0.0,0.318
+Week 3,74,Taurus,K9,6,7,1.17,3.0,2.0,0.0,0.538
+Week 3,75,Nodii,H4K,6,7,1.17,3.0,3.0,0.0,0.333
+Week 3,76,RageGod,H4K,6,7,1.17,3.0,3.0,0.0,0.333
+Week 3,77,Mac,H4K,6,7,1.17,3.0,2.0,0.0,0.333
+Week 3,78,Knight,OUTRGE,6,6,1.0,3.0,2.0,0.0,0.188
+Week 3,79,Levi,RGE,6,6,1.0,2.0,2.0,0.0,0.4
+Week 3,80,HunterZ,GENS,6,6,1.0,3.0,3.0,0.0,0.207
+Week 3,81,NinjaJod,RNTX,6,6,1.0,2.0,2.0,0.0,0.162
+Week 3,82,Proton,RNTX,6,6,1.0,2.0,1.0,0.0,0.162
+Week 3,83,Omegaa,OUTRGE,6,6,1.0,3.0,3.0,0.0,0.188
+Week 3,84,Nakul,SOUL,6,6,1.0,4.0,4.0,0.0,0.24
+Week 3,85,Reaper,TT,6,6,1.0,5.0,4.0,1.0,0.194
+Week 3,86,RicoOP,WELT,6,6,1.0,3.0,3.0,0.0,0.3
+Week 3,87,S1MP,MADK,6,6,1.0,2.0,3.0,0.0,0.273
+Week 3,88,Apollozz,NINZA,6,6,1.0,3.0,2.0,0.0,0.2
+Week 3,89,Shadow7,NINZA,6,6,1.0,2.0,2.0,0.0,0.2
+Week 3,90,Naman,M4,6,6,1.0,3.0,3.0,0.0,0.214
+Week 3,91,Psycho,RCE,6,6,1.0,4.0,3.0,0.0,0.12
+Week 3,92,Raiden,AX,6,6,1.0,4.0,3.0,0.0,0.171
+Week 3,93,Shyam,WELT,6,6,1.0,5.0,4.0,1.0,0.3
+Week 3,94,Yamiii,GODFVR,6,6,1.0,4.0,4.0,0.0,0.375
+Week 3,95,MasTer,QS,6,6,1.0,4.0,3.0,0.0,0.171
+Week 3,96,Zucksyyy,VJAY,6,6,1.0,3.0,3.0,0.0,0.261
+Week 3,97,Zereff,TKM,6,6,1.0,2.0,2.0,0.0,0.3
+Week 3,98,PHANTOM,DIEM,6,6,1.0,2.0,2.0,0.0,0.375
+Week 3,99,Shockwave,SBS,6,6,1.0,4.0,3.0,0.0,0.375
+Week 3,100,Legit,SOUL,6,5,0.83,3.0,3.0,0.0,0.2
+Week 3,101,A1mbot,VE,6,5,0.83,3.0,3.0,0.0,0.278
+Week 3,102,Ninnjuuu,7GODS,6,5,0.83,5.0,5.0,1.0,0.179
+Week 3,103,Beast,VE,6,5,0.83,2.0,3.0,0.0,0.278
+Week 3,104,Moksh,7GODS,6,5,0.83,3.0,3.0,0.0,0.179
+Week 3,105,Venom,ELT,6,5,0.83,2.0,2.0,0.0,0.2
+Week 3,106,Mafia,ELT,6,5,0.83,2.0,2.0,0.0,0.2
+Week 3,107,Gravity,GENS,6,5,0.83,4.0,4.0,0.0,0.172
+Week 3,108,Justin,GDR,6,5,0.83,3.0,3.0,0.0,0.25
+Week 3,109,Aadi,NBE,6,5,0.83,3.0,3.0,0.0,0.109
+Week 3,110,Ryzen,WIND,6,5,0.83,4.0,4.0,0.0,0.227
+Week 3,111,5py,LSDE,6,5,0.83,2.0,3.0,0.0,0.122
+Week 3,112,Gokuu,M4,6,5,0.83,2.0,2.0,0.0,0.179
+Week 3,113,DragonOP,WELT,6,5,0.83,4.0,4.0,0.0,0.25
+Week 3,114,Omegaa,BAR,6,5,0.83,2.0,3.0,0.0,0.179
+Week 3,115,Shayaan,BAR,6,5,0.83,3.0,3.0,0.0,0.179
+Week 3,116,NoBii,MADK,6,5,0.83,2.0,3.0,0.0,0.227
+Week 3,117,Hesperos,RSPT,6,5,0.83,4.0,4.0,0.0,0.227
+Week 3,118,Matrix,GODFVR,6,5,0.83,2.0,2.0,0.0,0.313
+Week 3,119,Punisher,SANTA,6,5,0.83,2.0,2.0,0.0,0.238
+Week 3,120,DipOP,GENXFM,6,5,0.83,3.0,3.0,0.0,0.294
+Week 3,121,PRATiK,SBS,6,5,0.83,3.0,4.0,0.0,0.313
+Week 3,122,ScarryJod,ELT,6,4,0.67,2.0,4.0,0.0,0.16
+Week 3,123,Aquanox,GDR,6,4,0.67,3.0,4.0,0.0,0.2
+Week 3,124,Neyo,GDR,6,4,0.67,3.0,4.0,0.0,0.2
+Week 3,125,Spower,GODL,6,4,0.67,2.0,4.0,0.0,0.444
+Week 3,126,Jelly,TAG,6,4,0.67,2.0,4.0,0.0,0.182
+Week 3,127,Areeb,EPI,6,4,0.67,2.0,3.0,0.0,0.154
+Week 3,128,Sensei,WF,6,4,0.67,1.0,2.0,0.0,0.114
+Week 3,129,Morty,ZARK,6,4,0.67,2.0,4.0,0.0,0.148
+Week 3,130,ChandanOP,ZARK,6,4,0.67,2.0,3.0,0.0,0.148
+Week 3,131,Nihu,GODFVR,6,4,0.67,2.0,3.0,0.0,0.25
+Week 3,132,Chokeboy,IRIS,6,4,0.67,3.0,4.0,0.0,0.222
+Week 3,133,Wanted,NQSH,6,4,0.67,2.0,3.0,0.0,0.286
+Week 3,134,Adonis,SANTA,6,4,0.67,2.0,4.0,0.0,0.19
+Week 3,135,Fraggernub,NQSH,6,4,0.67,2.0,3.0,0.0,0.286
+Week 3,136,Daksh,QS,6,4,0.67,1.0,2.0,0.0,0.114
+Week 3,137,Alpha,SANTA,6,4,0.67,2.0,3.0,0.0,0.19
+Week 3,138,SycnoOG,VJAY,6,4,0.67,2.0,3.0,0.0,0.174
+Week 3,139,PRiNCE,SBS,6,4,0.67,2.0,3.0,0.0,0.25
+Week 3,140,Lucifer,TKM,6,4,0.67,2.0,3.0,0.0,0.2
+Week 3,141,JONNY,VJAY,6,4,0.67,1.0,2.0,0.0,0.174
+Week 3,142,Smoker,K9,6,4,0.67,2.0,3.0,0.0,0.308
+Week 3,143,Insidious,DIEM,4,4,1.0,2.0,2.0,0.0,0.25
+Week 3,144,SahilOpAf,RGE,6,4,0.67,2.0,3.0,0.0,0.267
+Week 3,145,Lucifer,MYTH,6,3,0.5,3.0,5.0,0.0,0.12
+Week 3,146,Manya,GODL,6,3,0.5,2.0,4.0,0.0,0.333
+Week 3,147,Daddy,MYTH,6,3,0.5,3.0,5.0,0.0,0.12
+Week 3,148,Aaru,OG,6,3,0.5,1.0,3.0,0.0,0.1
+Week 3,149,Proo,RGE,6,3,0.5,2.0,4.0,0.0,0.2
+Week 3,150,MrIGL,TT,6,3,0.5,1.0,3.0,0.0,0.097
+Week 3,151,Eggy,EPI,6,3,0.5,1.0,3.0,0.0,0.115
+Week 3,152,Anonymous,4TR,6,3,0.5,2.0,4.0,0.0,0.077
+Week 3,153,YuvaOP,RISING,6,3,0.5,2.0,4.0,0.0,0.429
+Week 3,154,AnujTooOP,WW,6,3,0.5,2.0,4.0,0.0,0.5
+Week 3,155,Bunny,HB,6,3,0.5,3.0,5.0,0.0,0.111
+Week 3,156,Gokul,WELT,6,3,0.5,1.0,3.0,0.0,0.15
+Week 3,157,GyroGOD,4END,6,3,0.5,2.0,4.0,0.0,0.176
+Week 3,158,KrisOP,NQSH,6,3,0.5,2.0,4.0,0.0,0.214
+Week 3,159,Dope,NQSH,6,3,0.5,2.0,4.0,0.0,0.214
+Week 3,160,GamlaBoy,DIEM,6,3,0.5,2.0,4.0,0.0,0.188
+Week 3,161,FuZzy,DIEM,4,3,0.75,2.0,2.0,0.0,0.3
+Week 3,162,Harshu,IRIS,6,3,0.5,1.0,3.0,0.0,0.167
+Week 3,163,Yash18,LEFP,6,3,0.5,1.0,3.0,0.0,0.136
+Week 3,164,Harsh,TAG,6,2,0.33,2.0,5.0,0.0,0.091
+Week 3,165,Admino,GODL,6,2,0.33,2.0,5.0,0.0,0.222
+Week 3,166,Roman,RGE,6,2,0.33,1.0,4.0,0.0,0.133
+Week 3,167,Jonathan,TAG,6,2,0.33,2.0,5.0,0.0,0.091
+Week 3,168,Joker,SOUL,6,2,0.33,1.0,4.0,0.0,0.08
+Week 3,169,ShadowOG,MADK,6,2,0.33,1.0,4.0,0.0,0.091
+Week 3,170,Kyzer,WIND,6,2,0.33,1.0,4.0,0.0,0.091
+Week 3,171,Veyron,WW,6,2,0.33,1.0,4.0,0.0,0.333
+Week 3,172,FouL,RISING,6,2,0.33,1.0,4.0,0.0,0.286
+Week 3,173,Ayden,RSPT,6,2,0.33,1.0,4.0,0.0,0.091
+Week 3,174,BaDop,4END,6,2,0.33,2.0,5.0,0.0,0.118
+Week 3,175,ghost,GENXFM,6,2,0.33,1.0,4.0,0.0,0.118
+Week 3,176,Amaan,TKM,6,2,0.33,1.0,4.0,0.0,0.1
+Week 3,177,buNny,GENXFM,6,2,0.33,1.0,4.0,0.0,0.118
+Week 3,178,TapGod,IRIS,6,2,0.33,1.0,4.0,0.0,0.111
+Week 3,179,Hector,VE,6,1,0.17,1.0,5.0,0.0,0.056
+Week 3,180,Skipz,8BIT,5,1,0.2,1.0,4.0,0.0,0.031
+Week 3,181,Dreams,WW,6,1,0.17,1.0,5.0,0.0,0.167
+Week 3,182,BeardBaba,RISING,6,1,0.17,1.0,5.0,0.0,0.143
+Week 3,183,MannyJod,4END,6,1,0.17,1.0,5.0,0.0,0.059
+Week 3,184,RanveerOG,GODFVR,6,1,0.17,1.0,5.0,0.0,0.063
+Week 3,185,Saumraj,K9,6,1,0.17,1.0,5.0,0.0,0.077
+Week 3,186,Stranger,K9,3,1,0.33,1.0,2.0,0.0,0.143
+Week 3,187,Ryu,LEFP,6,1,0.17,1.0,5.0,0.0,0.045
+Week 3,188,Aadi07,SBS,6,1,0.17,1.0,5.0,0.0,0.063
+Week 3,189,Ezol,RISING,1,1,1.0,1.0,0.0,0.0,0.5
+Week 3,190,Saum4y,GODL,6,0,0.0,0.0,6.0,0.0,0.0
+Week 3,191,FoxOP,RISING,5,0,0.0,0.0,5.0,0.0,0.0
+Week 3,192,Beast04,WW,6,0,0.0,0.0,6.0,0.0,0.0
+Week 3,193,SnowJod,K9,3,0,0.0,0.0,3.0,0.0,0.0
+Week 3,194,Sujal,H4K,6,0,0.0,0.0,6.0,0.0,0.0
+Week 3,195,K47,DIEM,4,0,0.0,0.0,4.0,0.0,0.0
+Week 3,196,Hitman,HCATZ,1,0,0.0,0.0,1.0,0.0,
+Week 3,197,Shorty,8BIT,1,0,0.0,0.0,1.0,0.0,0.0
+Upper Bracket,1,JDGaming,LEFP,12,30,2.5,5.0,2.0,1.0,0.448
+Upper Bracket,2,Knight,OUTRGE,12,26,2.17,8.0,5.0,2.0,0.371
+Upper Bracket,3,Phoenix,NBE,12,26,2.17,6.0,6.0,3.0,0.406
+Upper Bracket,4,NinjaBoi,OUTRGE,12,23,1.92,5.0,4.0,1.0,0.329
+Upper Bracket,5,Saum4y,GODL,12,20,1.67,4.0,2.0,0.0,0.357
+Upper Bracket,6,Kratos,NBE,12,20,1.67,7.0,6.0,1.0,0.313
+Upper Bracket,7,Attanki,OG,12,20,1.67,5.0,4.0,2.0,0.303
+Upper Bracket,8,Termi,BAR,12,20,1.67,7.0,5.0,1.0,0.333
+Upper Bracket,9,Hexe,HCATZ,12,19,1.58,6.0,6.0,1.0,0.388
+Upper Bracket,10,Hydro,TAG,12,18,1.5,6.0,5.0,2.0,0.462
+Upper Bracket,11,RushBoy,HB,12,18,1.5,5.0,5.0,1.0,0.34
+Upper Bracket,12,Shayaan,BAR,12,18,1.5,4.0,5.0,0.0,0.3
+Upper Bracket,13,BeastOG,HCATZ,12,18,1.5,6.0,4.0,1.0,0.367
+Upper Bracket,14,Akop,OG,12,17,1.42,5.0,4.0,1.0,0.258
+Upper Bracket,15,WizzGod,OG,12,16,1.33,5.0,5.0,1.0,0.242
+Upper Bracket,16,Slug,OUTRGE,12,15,1.25,4.0,5.0,0.0,0.214
+Upper Bracket,17,NoBii,MADK,12,15,1.25,4.0,4.0,0.0,0.455
+Upper Bracket,18,Chokeboy,IRIS,12,15,1.25,7.0,7.0,1.0,0.375
+Upper Bracket,19,JONNY,VJAY,12,15,1.25,6.0,6.0,1.0,0.349
+Upper Bracket,20,Admino,GODL,12,14,1.17,4.0,5.0,0.0,0.25
+Upper Bracket,21,Spower,GODL,12,14,1.17,4.0,6.0,0.0,0.25
+Upper Bracket,22,Viper,4TR,12,14,1.17,8.0,8.0,1.0,0.311
+Upper Bracket,23,Smoker,K9,12,14,1.17,3.0,5.0,0.0,0.333
+Upper Bracket,24,Aaru,OG,12,13,1.08,3.0,5.0,0.0,0.197
+Upper Bracket,25,Punkk,BAR,12,13,1.08,4.0,6.0,0.0,0.217
+Upper Bracket,26,Bunny,HB,12,13,1.08,6.0,6.0,1.0,0.245
+Upper Bracket,27,Superb,TKM,12,13,1.08,4.0,5.0,0.0,0.351
+Upper Bracket,28,Yash18,LEFP,12,13,1.08,5.0,6.0,1.0,0.194
+Upper Bracket,29,Knowme,NBE,12,12,1.0,4.0,6.0,0.0,0.188
+Upper Bracket,30,WhiteT1ger,HB,12,12,1.0,4.0,6.0,0.0,0.226
+Upper Bracket,31,Honey,LEFP,12,12,1.0,4.0,7.0,0.0,0.179
+Upper Bracket,32,FlexJod,4TR,12,11,0.92,4.0,7.0,0.0,0.244
+Upper Bracket,33,Arther,4TR,12,11,0.92,5.0,6.0,1.0,0.244
+Upper Bracket,34,Litboii,VJAY,12,11,0.92,4.0,6.0,0.0,0.256
+Upper Bracket,35,Amaan,TKM,12,11,0.92,3.0,7.0,0.0,0.297
+Upper Bracket,36,Godx,HB,12,10,0.83,2.0,5.0,0.0,0.189
+Upper Bracket,37,SycnoOG,VJAY,12,10,0.83,4.0,7.0,0.0,0.233
+Upper Bracket,38,Taurus,K9,10,10,1.0,4.0,6.0,0.0,0.25
+Upper Bracket,39,Ryu,LEFP,9,10,1.11,3.0,3.0,0.0,0.2
+Upper Bracket,40,S1MP,MADK,12,9,0.75,4.0,7.0,0.0,0.273
+Upper Bracket,41,Anonymous,4TR,12,9,0.75,3.0,7.0,0.0,0.2
+Upper Bracket,42,KaaLan,LSDE,12,9,0.75,2.0,5.0,0.0,0.273
+Upper Bracket,43,Omegaa,BAR,12,9,0.75,3.0,7.0,0.0,0.15
+Upper Bracket,44,Spirit,HCATZ,12,9,0.75,6.0,8.0,1.0,0.184
+Upper Bracket,45,Saumraj,K9,12,9,0.75,3.0,6.0,0.0,0.214
+Upper Bracket,46,Harsh,TAG,12,8,0.67,3.0,6.0,0.0,0.205
+Upper Bracket,47,Manya,GODL,12,8,0.67,2.0,5.0,0.0,0.143
+Upper Bracket,48,Jelly,TAG,12,8,0.67,3.0,7.0,0.0,0.205
+Upper Bracket,49,5py,LSDE,12,8,0.67,2.0,6.0,0.0,0.242
+Upper Bracket,50,Afu,LSDE,12,8,0.67,3.0,7.0,0.0,0.242
+Upper Bracket,51,EviL,LSDE,12,8,0.67,3.0,6.0,0.0,0.242
+Upper Bracket,52,Arto,IRIS,10,8,0.8,2.0,3.0,0.0,0.229
+Upper Bracket,53,Lucifer,TKM,12,8,0.67,2.0,6.0,0.0,0.216
+Upper Bracket,54,YprBolte,IRIS,11,8,0.73,1.0,3.0,0.0,0.222
+Upper Bracket,55,Zucksyyy,VJAY,12,7,0.58,3.0,8.0,0.0,0.163
+Upper Bracket,56,TapGod,IRIS,12,7,0.58,4.0,8.0,0.0,0.175
+Upper Bracket,57,Aadi,NBE,12,6,0.5,2.0,8.0,0.0,0.094
+Upper Bracket,58,Omegaa,OUTRGE,12,6,0.5,2.0,8.0,0.0,0.086
+Upper Bracket,59,SnowJod,K9,8,6,0.75,2.0,5.0,0.0,0.222
+Upper Bracket,60,Jonathan,TAG,12,5,0.42,3.0,9.0,0.0,0.128
+Upper Bracket,61,ClutchGod,MADK,12,5,0.42,3.0,9.0,0.0,0.152
+Upper Bracket,62,Zereff,TKM,12,5,0.42,2.0,9.0,0.0,0.135
+Upper Bracket,63,ShadowOG,MADK,12,4,0.33,1.0,8.0,0.0,0.121
+Upper Bracket,64,Sketch,HCATZ,12,3,0.25,1.0,9.0,0.0,0.061
+Upper Bracket,65,Stranger,K9,6,3,0.5,2.0,4.0,0.0,0.176
+Upper Bracket,66,Harshu,IRIS,3,2,0.67,1.0,1.0,0.0,0.222
+Upper Bracket,67,Max,LEFP,3,2,0.67,1.0,1.0,0.0,0.118
+Overall,1,NinjaBoi,OUTRGE,30,57,1.9,,,,
+Overall,2,Phoenix,NBE,30,51,1.7,,,,
+Overall,3,Knight,OUTRGE,30,50,1.6666666666666667,,,,
+Overall,4,Hydro,TAG,30,49,1.6333333333333333,,,,
+Overall,5,Kratos,NBE,30,48,1.6,,,,
+Overall,6,Viper,4TR,30,47,1.5666666666666667,,,,
+Overall,7,Akop,OG,30,46,1.5333333333333334,,,,
+Overall,8,BeastOG,HCATZ,30,44,1.4666666666666666,,,,
+Overall,9,WizzGod,OG,30,43,1.4333333333333333,,,,
+Overall,10,Hexe,HCATZ,30,43,1.4333333333333333,,,,
+Overall,11,YprBolte,IRIS,24,42,1.75,,,,
+Overall,12,Sarang,8BIT,18,41,2.2777777777777777,,,,
+Overall,13,Knowme,NBE,30,41,1.3666666666666667,,,,
+Overall,14,Superb,TKM,30,41,1.3666666666666667,,,,
+Overall,15,Attanki,OG,30,39,1.3,,,,
+Overall,16,Termi,BAR,30,39,1.3,,,,
+Overall,17,Punkk,BAR,30,39,1.3,,,,
+Overall,18,Litboii,VJAY,30,39,1.3,,,,
+Overall,19,RushBoy,HB,30,38,1.2666666666666666,,,,
+Overall,20,S1MP,MADK,30,38,1.2666666666666666,,,,
+Overall,21,JDGaming,LEFP,18,38,2.111111111111111,,,,
+Overall,22,Slug,OUTRGE,30,37,1.2333333333333334,,,,
+Overall,23,Justin,GDR,18,37,2.0555555555555554,,,,
+Overall,24,SarwarOG,ZARK,18,37,2.0555555555555554,,,,
+Overall,25,Godx,HB,27,37,1.3703703703703705,,,,
+Overall,26,NoBii,MADK,30,37,1.2333333333333334,,,,
+Overall,27,Saum4y,GODL,30,36,1.2,,,,
+Overall,28,JONNY,VJAY,30,36,1.2,,,,
+Overall,29,Yashu,QS,18,35,1.9444444444444444,,,,
+Overall,30,Admino,GODL,30,34,1.1333333333333333,,,,
+Overall,31,Pain,RNTX,18,34,1.8888888888888888,,,,
+Overall,32,Shubh,8BIT,18,34,1.8888888888888888,,,,
+Overall,33,DhruvG,RCE,18,33,1.8333333333333333,,,,
+Overall,34,WhiteT1ger,HB,30,33,1.1,,,,
+Overall,35,Lobster,EPI,18,33,1.8333333333333333,,,,
+Overall,36,Fragger,RCE,18,33,1.8333333333333333,,,,
+Overall,37,Taurus,K9,28,33,1.1785714285714286,,,,
+Overall,38,TraceGod,RNTX,18,32,1.7777777777777777,,,,
+Overall,39,Spower,GODL,30,32,1.0666666666666667,,,,
+Overall,40,Arther,4TR,30,32,1.0666666666666667,,,,
+Overall,41,Shayaan,BAR,30,32,1.0666666666666667,,,,
+Overall,42,Bunny,HB,28,32,1.1428571428571428,,,,
+Overall,43,Chokeboy,IRIS,30,32,1.0666666666666667,,,,
+Overall,44,Goblin,SOUL,18,31,1.7222222222222223,,,,
+Overall,45,Viperr,GENS,18,31,1.7222222222222223,,,,
+Overall,46,FlexJod,4TR,30,31,1.0333333333333334,,,,
+Overall,47,Spirit,HCATZ,30,31,1.0333333333333334,,,,
+Overall,48,Maxioso,RSPT,18,30,1.6666666666666667,,,,
+Overall,49,Apollozz,NINZA,18,29,1.6111111111111112,,,,
+Overall,50,KaaLan,LSDE,30,29,0.9666666666666667,,,,
+Overall,51,ClutchGod,MADK,30,29,0.9666666666666667,,,,
+Overall,52,Spraygod,WF,18,29,1.6111111111111112,,,,
+Overall,53,Harsh,TAG,30,28,0.9333333333333333,,,,
+Overall,54,EviL,LSDE,30,28,0.9333333333333333,,,,
+Overall,55,Honey,LEFP,30,28,0.9333333333333333,,,,
+Overall,56,RexBoy,7GODS,18,27,1.5,,,,
+Overall,57,Mafia,ELT,18,27,1.5,,,,
+Overall,58,Dope,NQSH,18,27,1.5,,,,
+Overall,59,Smoker,K9,24,27,1.125,,,,
+Overall,60,Justy,TT,18,26,1.4444444444444444,,,,
+Overall,61,SyraX,AX,18,26,1.4444444444444444,,,,
+Overall,62,Proo,AX,18,26,1.4444444444444444,,,,
+Overall,63,Archit,QS,18,26,1.4444444444444444,,,,
+Overall,64,Sketch,HCATZ,29,26,0.896551724137931,,,,
+Overall,65,Legit,SOUL,18,25,1.3888888888888888,,,,
+Overall,66,HunterZ,GENS,18,25,1.3888888888888888,,,,
+Overall,67,DeltaPG,GDR,18,25,1.3888888888888888,,,,
+Overall,68,Harshil,MYTH,18,25,1.3888888888888888,,,,
+Overall,69,Coffin,SANTA,18,25,1.3888888888888888,,,,
+Overall,70,Detrox,MYTH,18,24,1.3333333333333333,,,,
+Overall,71,A1mbot,VE,18,24,1.3333333333333333,,,,
+Overall,72,Aimgod,TT,18,24,1.3333333333333333,,,,
+Overall,73,Afu,LSDE,30,24,0.8,,,,
+Overall,74,Areeb,EPI,18,24,1.3333333333333333,,,,
+Overall,75,Zucksyyy,VJAY,30,24,0.8,,,,
+Overall,76,Lucifer,TKM,30,24,0.8,,,,
+Overall,77,PAINisLIVE,ZARK,18,23,1.2777777777777777,,,,
+Overall,78,Javin,NINZA,17,23,1.3529411764705883,,,,
+Overall,79,MasTer,QS,18,23,1.2777777777777777,,,,
+Overall,80,SycnoOG,VJAY,30,23,0.7666666666666667,,,,
+Overall,81,Zereff,TKM,30,23,0.7666666666666667,,,,
+Overall,82,Skipz,8BIT,17,22,1.2941176470588236,,,,
+Overall,83,Neyo,GDR,18,22,1.2222222222222223,,,,
+Overall,84,Jelly,TAG,30,22,0.7333333333333333,,,,
+Overall,85,RicoOP,WELT,18,22,1.2222222222222223,,,,
+Overall,86,Fierce,NINZA,18,22,1.2222222222222223,,,,
+Overall,87,Omegaa,BAR,30,22,0.7333333333333333,,,,
+Overall,88,Shyam,WELT,18,22,1.2222222222222223,,,,
+Overall,89,PRATiK,SBS,18,22,1.2222222222222223,,,,
+Overall,90,Omegaa,OUTRGE,30,21,0.7,,,,
+Overall,91,Henry,M4,18,21,1.1666666666666667,,,,
+Overall,92,Amaan,TKM,30,21,0.7,,,,
+Overall,93,Hector,VE,18,20,1.1111111111111112,,,,
+Overall,94,Beast,VE,18,20,1.1111111111111112,,,,
+Overall,95,Juicy,8BIT,18,20,1.1111111111111112,,,,
+Overall,96,Manya,GODL,30,20,0.6666666666666666,,,,
+Overall,97,Jonathan,TAG,30,20,0.6666666666666666,,,,
+Overall,98,Shadow7,NINZA,18,20,1.1111111111111112,,,,
+Overall,99,Goten,WF,18,20,1.1111111111111112,,,,
+Overall,100,Yamiii,GODFVR,18,20,1.1111111111111112,,,,
+Overall,101,Saumraj,K9,30,20,0.6666666666666666,,,,
+Overall,102,Yash18,LEFP,30,20,0.6666666666666666,,,,
+Overall,103,Ninnjuuu,7GODS,18,19,1.0555555555555556,,,,
+Overall,104,Ninja,7GODS,18,19,1.0555555555555556,,,,
+Overall,105,ScarryJod,ELT,18,19,1.0555555555555556,,,,
+Overall,106,5py,LSDE,30,19,0.6333333333333333,,,,
+Overall,107,YuvaOP,RISING,18,19,1.0555555555555556,,,,
+Overall,108,AnujTooOP,WW,18,19,1.0555555555555556,,,,
+Overall,109,Devotee,AX,18,19,1.0555555555555556,,,,
+Overall,110,K4NHA,WF,18,19,1.0555555555555556,,,,
+Overall,111,Daksh,QS,18,19,1.0555555555555556,,,,
+Overall,112,SnowJod,K9,23,19,0.8260869565217391,,,,
+Overall,113,RageGod,H4K,18,19,1.0555555555555556,,,,
+Overall,114,Levi,RGE,17,18,1.0588235294117647,,,,
+Overall,115,Nakul,SOUL,18,18,1.0,,,,
+Overall,116,Nooob,M4,18,18,1.0,,,,
+Overall,117,Flash,RCE,18,18,1.0,,,,
+Overall,118,DragonOP,WELT,18,18,1.0,,,,
+Overall,119,ChandanOP,ZARK,18,18,1.0,,,,
+Overall,120,GyroGOD,4END,18,18,1.0,,,,
+Overall,121,DipOP,GENXFM,18,18,1.0,,,,
+Overall,122,PHANTOM,DIEM,18,18,1.0,,,,
+Overall,123,Ryu,LEFP,27,18,0.6666666666666666,,,,
+Overall,124,Shockwave,SBS,18,18,1.0,,,,
+Overall,125,Aaru,OG,30,17,0.5666666666666667,,,,
+Overall,126,Proton,RNTX,18,17,0.9444444444444444,,,,
+Overall,127,Ryzen,WIND,18,17,0.9444444444444444,,,,
+Overall,128,Anonymous,4TR,30,17,0.5666666666666667,,,,
+Overall,129,Joyesh,4END,18,17,0.9444444444444444,,,,
+Overall,130,Punisher,SANTA,18,17,0.9444444444444444,,,,
+Overall,131,Rony,VE,18,16,0.8888888888888888,,,,
+Overall,132,Fury,GENS,18,16,0.8888888888888888,,,,
+Overall,133,Aadi,NBE,30,16,0.5333333333333333,,,,
+Overall,134,NinjaJod,RNTX,18,16,0.8888888888888888,,,,
+Overall,135,Infinity,WIND,18,16,0.8888888888888888,,,,
+Overall,136,Ralphie,EPI,18,16,0.8888888888888888,,,,
+Overall,137,Gokul,WELT,18,16,0.8888888888888888,,,,
+Overall,138,damuuu,GENXFM,17,16,0.9411764705882353,,,,
+Overall,139,GamlaBoy,DIEM,18,16,0.8888888888888888,,,,
+Overall,140,Nodii,H4K,18,16,0.8888888888888888,,,,
+Overall,141,Aquanox,GDR,18,15,0.8333333333333334,,,,
+Overall,142,Owais,ELT,18,15,0.8333333333333334,,,,
+Overall,143,Gravity,GENS,18,15,0.8333333333333334,,,,
+Overall,144,Proo,RGE,18,15,0.8333333333333334,,,,
+Overall,145,Reaper,TT,18,15,0.8333333333333334,,,,
+Overall,146,Gokuu,M4,18,15,0.8333333333333334,,,,
+Overall,147,Nihu,GODFVR,18,15,0.8333333333333334,,,,
+Overall,148,Wanted,NQSH,18,15,0.8333333333333334,,,,
+Overall,149,Harshu,IRIS,21,15,0.7142857142857143,,,,
+Overall,150,Venom,ELT,18,14,0.7777777777777778,,,,
+Overall,151,MrIGL,TT,18,14,0.7777777777777778,,,,
+Overall,152,Eggy,EPI,16,14,0.875,,,,
+Overall,153,ShadowOG,MADK,30,14,0.4666666666666667,,,,
+Overall,154,Veyron,WW,18,14,0.7777777777777778,,,,
+Overall,155,Psycho,RCE,12,14,1.1666666666666667,,,,
+Overall,156,Probot,WIND,18,14,0.7777777777777778,,,,
+Overall,157,Matrix,GODFVR,18,14,0.7777777777777778,,,,
+Overall,158,MannyJod,4END,18,14,0.7777777777777778,,,,
+Overall,159,Max,LEFP,15,14,0.9333333333333333,,,,
+Overall,160,Naman,M4,14,13,0.9285714285714286,,,,
+Overall,161,Hesperos,RSPT,18,13,0.7222222222222222,,,,
+Overall,162,BaDop,4END,18,13,0.7222222222222222,,,,
+Overall,163,PRiNCE,SBS,18,13,0.7222222222222222,,,,
+Overall,164,FouL,RISING,18,12,0.6666666666666666,,,,
+Overall,165,Lens,RSPT,17,12,0.7058823529411765,,,,
+Overall,166,Adonis,SANTA,18,12,0.6666666666666666,,,,
+Overall,167,Fraggernub,NQSH,18,12,0.6666666666666666,,,,
+Overall,168,FuZzy,DIEM,16,12,0.75,,,,
+Overall,169,Moksh,7GODS,18,11,0.6111111111111112,,,,
+Overall,170,Dreams,WW,18,11,0.6111111111111112,,,,
+Overall,171,Raiden,AX,18,11,0.6111111111111112,,,,
+Overall,172,ghost,GENXFM,18,11,0.6111111111111112,,,,
+Overall,173,TapGod,IRIS,30,11,0.36666666666666664,,,,
+Overall,174,Insidious,DIEM,13,11,0.8461538461538461,,,,
+Overall,175,Lovish,RGE,11,10,0.9090909090909091,,,,
+Overall,176,Roman,RGE,18,10,0.5555555555555556,,,,
+Overall,177,Joker,SOUL,18,10,0.5555555555555556,,,,
+Overall,178,Ayden,RSPT,18,10,0.5555555555555556,,,,
+Overall,179,Alpha,SANTA,18,10,0.5555555555555556,,,,
+Overall,180,KrisOP,NQSH,18,10,0.5555555555555556,,,,
+Overall,181,Arto,IRIS,15,9,0.6,,,,
+Overall,182,Toxic,RCE,6,9,1.5,,,,
+Overall,183,Lucifer,MYTH,18,8,0.4444444444444444,,,,
+Overall,184,FoxOP,RISING,17,8,0.47058823529411764,,,,
+Overall,185,Sensei,WF,18,8,0.4444444444444444,,,,
+Overall,186,Morty,ZARK,18,8,0.4444444444444444,,,,
+Overall,187,Wizard,H4K,12,8,0.6666666666666666,,,,
+Overall,188,buNny,GENXFM,18,7,0.3888888888888889,,,,
+Overall,189,Stranger,K9,15,7,0.4666666666666667,,,,
+Overall,190,Mac,H4K,6,7,1.1666666666666667,,,,
+Overall,191,Beast04,WW,18,6,0.3333333333333333,,,,
+Overall,192,Daddy,MYTH,18,5,0.2777777777777778,,,,
+Overall,193,BeardBaba,RISING,18,5,0.2777777777777778,,,,
+Overall,194,Aadi07,SBS,18,5,0.2777777777777778,,,,
+Overall,195,Kyzer,WIND,18,4,0.2222222222222222,,,,
+Overall,196,SahilOpAf,RGE,8,4,0.5,,,,
+Overall,197,KRSNAJOD,M4,4,3,0.75,,,,
+Overall,198,RanveerOG,GODFVR,18,2,0.1111111111111111,,,,
+Overall,199,FanOP,EPI,2,2,1.0,,,,
+Overall,200,Sujal,H4K,18,1,0.05555555555555555,,,,
+Overall,201,HEROO,HB,5,1,0.2,,,,
+Overall,202,Jazzy,RSPT,1,1,1.0,,,,
+Overall,203,mogliOP,GENXFM,1,1,1.0,,,,
+Overall,204,Auxin,NINZA,1,1,1.0,,,,
+Overall,205,Ezol,RISING,1,1,1.0,,,,
+Overall,206,K47,DIEM,7,0,0.0,,,,
+Overall,207,Hitman,HCATZ,1,0,0.0,,,,
+Overall,208,Shorty,8BIT,1,0,0.0,,,,
