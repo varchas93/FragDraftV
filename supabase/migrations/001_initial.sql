@@ -47,6 +47,12 @@ alter table public.admins enable row level security;
 alter table public.app_state enable row level security;
 alter table public.team_entries enable row level security;
 
+-- Allow a signed-in user to read only their own admin membership. The app
+-- primarily uses is_admin(), but this policy keeps direct membership checks
+-- safe and functional for authenticated clients.
+create policy "read own admin membership" on public.admins
+for select to authenticated using (user_id = auth.uid());
+
 create policy "read own profile" on public.profiles for select to authenticated using (id = auth.uid());
 create policy "create own profile" on public.profiles for insert to authenticated with check (id = auth.uid());
 create policy "update own profile" on public.profiles for update to authenticated using (id = auth.uid()) with check (id = auth.uid());
