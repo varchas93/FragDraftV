@@ -5,5 +5,5 @@ import RealtimeRefresh from "../components/realtime-refresh";
 export const metadata: Metadata = { title: "Frag Draft V", description: "BGMI fantasy tournament arena" };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="en"><body><RealtimeRefresh />{children}</body></html>;
+  return <html lang="en"><body><RealtimeRefresh /><a className="global-home" href="/dashboard" aria-label="Return to home" title="Home">⌂</a>{children}</body></html>;
 }
