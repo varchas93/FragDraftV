@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; --lime: #b6ff00; --ink: #080a08; --panel: #171c16; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--ink); color: #f7f8f2; font-family: 'Space Grotesk', system-ui, sans-serif; }
+.shell { min-height: 100vh; padding: 20px clamp(16px, 4vw, 64px) 56px; background: radial-gradient(ellipse at 50% -15%, #263914 0, #11160f 38%, var(--ink) 72%); }
+.topbar { display:flex; align-items:center; justify-content:space-between; max-width:1280px; margin:auto; padding:10px 0 28px; }
+.brand { display:flex; align-items:center; gap:10px; font-weight:800; letter-spacing:-.04em; font-size:1.2rem; }.brand span { color:var(--lime); }
+.hero { max-width:1280px; margin:0 auto 28px; padding:clamp(28px,7vw,82px) 0 28px; border-bottom:1px solid #b6ff0030; }.kicker { color:var(--lime); text-transform:uppercase; letter-spacing:.18em; font-size:.72rem; font-weight:700; }.hero h1 { max-width:700px; margin:12px 0; font-size:clamp(3rem,8vw,7rem); line-height:.88; letter-spacing:-.08em; }.hero h1 span { color:var(--lime); }.hero p { max-width:650px; color:#aeb5a2; line-height:1.6; }
+.lane { max-width:1280px; margin:26px auto; }.lane h2 { margin-bottom:4px; font-size:.75rem; color:var(--lime); letter-spacing:.18em; text-transform:uppercase; }.lane p { color:#8f9887; }.cards { display:grid; gap:12px; }.card { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:18px; border:1px solid #ffffff16; border-radius:20px; background:var(--panel); }.card.live { border-color:#b6ff0099; box-shadow:0 12px 30px #b6ff0016; }.card.completed { opacity:.52; }.pill { display:inline-flex; padding:5px 9px; border-radius:999px; background:var(--lime); color:#12170d; font-size:.7rem; font-weight:800; }.button { border:0; border-radius:14px; padding:12px 16px; background:var(--lime); color:#10150b; font-weight:800; cursor:pointer; }
+@media (max-width: 640px) { .shell { padding:12px 14px 40px; }.topbar { padding-bottom:12px; }.hero { padding:44px 0 24px; }.hero h1 { font-size:clamp(3.2rem,17vw,5rem); }.card { align-items:flex-start; flex-direction:column; }.button { width:100%; min-height:48px; }.lane { margin:22px auto; } }
