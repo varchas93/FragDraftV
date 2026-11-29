@@ -1,0 +1,3 @@
+import { redirect } from "next/navigation";
+import { requireAdmin } from "../../../lib/authz";
+export default async function AdminPage() { const { user, isAdmin } = await requireAdmin(); if (!user) redirect("/login?next=/dashboard/admin"); if (!isAdmin) return <main className="shell"><section className="hero"><div className="kicker">Access denied</div><h1>Admin access required.</h1><p>Your account is signed in but is not listed in the Supabase admins table.</p></section></main>; return <main className="shell"><section className="hero"><div className="kicker">Admin console</div><h1>Run the arena.</h1><p>Admin authorization is active for {user.email}. Tournament creation, pool management, CSV imports, and status changes will be migrated here next.</p></section></main>; }
