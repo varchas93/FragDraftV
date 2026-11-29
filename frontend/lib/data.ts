@@ -10,3 +10,9 @@ export async function loadAppState() {
   const payload = (state?.payload || { tournaments: [] }) as AppState;
   return { tournaments: payload.tournaments || [], teams: (entries || []) as FantasyTeam[] };
 }
+
+export async function loadPublicTournaments() {
+  const supabase = await createSupabaseServerClient();
+  const { data } = await supabase.from("app_state").select("payload").eq("id", "default").maybeSingle();
+  return ((data?.payload as AppState | null)?.tournaments || []);
+}
