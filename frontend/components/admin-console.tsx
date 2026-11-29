@@ -1,6 +1,6 @@
 "use client";
 import {useMemo,useState} from "react";
-type T={id:string;name:string;status:string;is_master:boolean;master_id:string|null;include_assist_points:boolean;include_contribution_points:boolean;stats?:any[]};
+type T={id:string;name:string;status:string;is_master:boolean;master_id:string|null;include_assist_points:boolean;include_contribution_points:boolean;stats?:any[];stats_imports?:any[]};
 export default function AdminConsole({masters,tournaments}:{masters:{id:string;name:string}[];tournaments:T[]}){
  const [tab,setTab]=useState("overview");const [name,setName]=useState("");const [status,setStatus]=useState("upcoming");const [master,setMaster]=useState("");const [assist,setAssist]=useState(false);const [contribution,setContribution]=useState(true);const [selected,setSelected]=useState<T|null>(null);const [message,setMessage]=useState("");const [start,setStart]=useState("1");const [end,setEnd]=useState("1");
  async function create(body:any){const r=await fetch("/api/admin/tournaments",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify(body)});const d=await r.json();setMessage(r.ok?`Created ${d.event.name}. Reload to refresh.`:(d.error||"Create failed"));}
