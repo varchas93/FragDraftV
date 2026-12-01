@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { randomUUID } from "crypto";
 import { requireAdmin } from "../../../../lib/authz";
 import { PMGC_GREEN_TEAMS } from "../../../../lib/pmgc-green";
+import { PMGC_RED_TEAMS } from "../../../../lib/pmgc-red";
 
 export async function POST(request: Request) {
   const { supabase, user, isAdmin } = await requireAdmin(); if (!user || !isAdmin) return NextResponse.json({ error: "Admin access required" }, { status: 403 });
@@ -12,6 +13,11 @@ export async function POST(request: Request) {
     const event = { id: randomUUID(), name: "Group Stage - Green", status: "open", master_id: master.id, round_name: "Group Stage - Green", period: "PMGC 2026", players, stats: [], stats_imported: false, include_assist_points: true, include_contribution_points: true };
     payload.tournaments = [...(payload.tournaments || []), event]; master.round_ids = [...(master.round_ids || []), event.id];
     const { error } = await supabase.from("app_state").update({ payload, updated_at: new Date().toISOString() }).eq("id", "default"); if (error) return NextResponse.json({ error: error.message }, { status: 400 }); return NextResponse.json({ event, playerCount: players.length });
+  }
+  if (body.template === "pmgc-red") {
+    const master = payload.tournaments.find((item: any) => item.name === "PUBG Mobile Global Championship 2026"); if (!master) return NextResponse.json({ error: "PMGC 2026 master tournament not found" }, { status: 404 });
+    const players = Object.entries(PMGC_RED_TEAMS).flatMap(([team,names]) => names.map((player,index) => ({id:`${team}::${player}`,player,esports_team:team,period:"PMGC 2026",rank:index+1,elims:0,points:0})));
+    const event = {id:randomUUID(),name:"Group Stage - Red",status:"open",master_id:master.id,round_name:"Group Stage - Red",period:"PMGC 2026",players,stats:[],stats_imported:false,include_assist_points:true,include_contribution_points:true}; payload.tournaments=[...(payload.tournaments||[]),event]; master.round_ids=[...(master.round_ids||[]),event.id]; const {error}=await supabase.from("app_state").update({payload,updated_at:new Date().toISOString()}).eq("id","default"); if(error)return NextResponse.json({error:error.message},{status:400}); return NextResponse.json({event,playerCount:players.length});
   }
   if (!body.name) return NextResponse.json({ error: "Tournament name is required" }, { status: 400 });
   const event = { id: randomUUID(), name: String(body.name).trim(), status: body.status || "upcoming", is_master: Boolean(body.is_master), master_id: body.master_id || null, players: [], stats: [], stats_imported: false, include_assist_points: Boolean(body.include_assist_points), include_contribution_points: body.include_contribution_points !== false };
