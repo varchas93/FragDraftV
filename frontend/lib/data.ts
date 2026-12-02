@@ -1,5 +1,9 @@
 import { createSupabaseServerClient } from "./supabase-server";
 import type { AppState, FantasyTeam } from "./domain";
+import { PMGC_RED_TEAMS } from "./pmgc-red";
+import { PMGC_GREEN_TEAMS } from "./pmgc-green";
+
+function repairPools(tournaments:any[]){return tournaments.map((item:any)=>{const teams=item.name==="Group Stage - Red"?PMGC_RED_TEAMS:item.name==="Group Stage - Green"?PMGC_GREEN_TEAMS:null;if(!teams||item.players?.length)return item;return {...item,status:"open",players:Object.entries(teams).flatMap(([team,names])=>(names as string[]).map((player,index)=>({id:`${team}::${player}`,player,esports_team:team,period:"PMGC 2026",rank:index+1,elims:0,points:0})))}})}
 
 export async function loadAppState() {
   const supabase = await createSupabaseServerClient();
@@ -8,7 +12,7 @@ export async function loadAppState() {
     supabase.from("team_entries").select("id,tournament_id,team_name,owner,players,captain,vice_captain").order("created_at", { ascending: false }),
   ]);
   const payload = (state?.payload || { tournaments: [] }) as AppState;
-  return { tournaments: payload.tournaments || [], teams: (entries || []) as FantasyTeam[] };
+  return { tournaments: repairPools(payload.tournaments || []), teams: (entries || []) as FantasyTeam[] };
 }
 
 export async function loadPublicTournaments() {
