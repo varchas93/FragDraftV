@@ -12,7 +12,7 @@ export async function loadAppState() {
     supabase.from("team_entries").select("id,tournament_id,team_name,owner,players,captain,vice_captain").order("created_at", { ascending: false }),
   ]);
   const payload = (state?.payload || { tournaments: [] }) as AppState;
-  return { tournaments: repairPools(payload.tournaments || []), teams: (entries || []) as FantasyTeam[] };
+  const stored=(entries||[]) as FantasyTeam[];const imported=(payload.tournaments||[]).flatMap((t:any)=>(t.imported_teams||[]));const teams=[...stored,...imported.filter((x:any)=>!stored.some(y=>y.id===x.id))] as FantasyTeam[];return { tournaments: repairPools(payload.tournaments || []), teams };
 }
 
 export async function loadPublicTournaments() {
